@@ -129,6 +129,11 @@ jobs:
         git clone --depth=1 ${{ env.DEVICE_TREE_URL }} -b ${{ env.DEVICE_TREE_BRANCH }} ./${{ env.DEVICE_PATH }}
       working-directory: ${{ steps.pwd.outputs.workspace-folder }}
 
+    - name: Patch fingerprint HIDL 2.1
+      run: |
+        cd ${{ steps.pwd.outputs.workspace-folder }}/${{ env.MANIFEST_BRANCH }}
+        python3 ${{ env.DEVICE_PATH }}/tools/patch_fp_hidl21.py
+
     - name: Get latest device tree commit
       id: devtree_commit
       run: |
