@@ -1,0 +1,995 @@
+--------- beginning of main
+10-17 11:21:59.785   548   548 I hwservicemanager: getFrameworkHalManifest: Reading VINTF information.
+10-17 11:21:59.785   548   548 I hwservicemanager: getDeviceHalManifest: Reading VINTF information.
+--------- beginning of events
+10-17 11:21:59.787   549   549 I [1003]  : SELinux: Loaded service context from:
+10-17 11:21:59.787   549   549 I [1003]  : 		/system/etc/selinux/plat_service_contexts
+10-17 11:21:59.787   549   549 I [1003]  : 		/system_ext_service_contexts
+10-17 11:21:59.787   549   549 I [1003]  : 		/product_service_contexts
+10-17 11:21:59.787   549   549 I [1003]  : 		/vendor_service_contexts
+10-17 11:21:59.787   548   548 I hwservicemanager: getDeviceHalManifest: Successfully processed VINTF information
+10-17 11:21:59.787   548   548 I hwservicemanager: getFrameworkHalManifest: Successfully processed VINTF information
+10-17 11:21:59.787   549   549 I [1003]  : avc:  denied  { add } for pid=549 uid=0 name=manager scontext=u:r:recovery:s0 tcontext=u:object_r:service_manager_service:s0 tclass=service_manager permissive=1
+10-17 11:21:59.788   548   548 E SELinux : avc:  denied  { add } for interface=android.hidl.base::IBase sid=u:r:recovery:s0 pid=548 scontext=u:r:recovery:s0 tcontext=u:object_r:hidl_base_hwservice:s0 tclass=hwservice_manager permissive=1
+--------- beginning of system
+10-17 11:21:59.810   551   551 I keystore2: system/security/keystore2/src/keystore2_main.rs:61 - Keystore2 is starting.
+10-17 11:21:59.810   551   551 I keystore2: system/security/keystore2/src/keystore2_main.rs:67 - Setting up sqlite logging for keystore2
+10-17 11:21:59.811   551   561 I keystore2: system/security/keystore2/src/maintenance.rs:294 - start monitoring 'apexd.status' property
+10-17 11:21:59.811   551   551 I keystore2: system/security/keystore2/src/keystore2_main.rs:105 - Starting thread pool now.
+10-17 11:21:59.811   551   561 I keystore2: system/security/keystore2/src/maintenance.rs:299 - property 'apexd.status' is now 'Err(SystemPropertyAbsent)'
+10-17 11:21:59.811   551   562 I keystore2: system/security/keystore2/src/globals.rs:474 - monitoring for sys.boot_completed=1
+10-17 11:21:59.811   551   561 I keystore2: system/security/keystore2/src/maintenance.rs:304 - await a change to 'apexd.status'...
+10-17 11:21:59.812   551   563 E cutils-trace: Error opening trace file: No such file or directory (2)
+--------- beginning of kernel
+10-17 11:21:53.926     0     0 I         : Booting Linux on physical CPU 0x0
+10-17 11:21:53.926     0     0 I         : Linux version 4.14.340-OrangeFox-vayu-crdroid-340 (darth9@darth9-server) (ZyC clang version 20.0.0git, LLD 20.0.0) #1 SMP PREEMPT Mon Jan 6 17:00:00 GMT 2025
+10-17 11:21:53.926     0     0 I Boot CPU: AArch64 Processor [51df805e]
+10-17 11:21:53.926     0     0 I random  : crng init done
+10-17 11:21:53.926     0     0 I Machine : Qualcomm Technologies, Inc. SM8150 V2 PM8150 VAYU
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000fd400000, size 40 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000fcc00000, size 8 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node sp_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000fbc00000, size 16 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node user_contig_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000fac00000, size 16 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node adsp_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000f0c00000, size 160 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node secure_display_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000f0800000, size 4 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node cdsp_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created CMA memory pool at 0x00000000ef800000, size 16 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x000000008b700000, size 5 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node camera_region@8b700000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x000000008bc00000, size 1 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_wlan_fw_region@8bc00000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x000000008bd80000, size 0 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_npu_region@8bd80000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x000000008be00000, size 34 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_adsp_region@8be00000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x000000008e000000, size 150 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node modem_region@8e000000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000097600000, size 5 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_video_region@97600000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000097b00000, size 20 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_slpi_region@97b00000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000098f00000, size 0 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_ipa_fw_region@98f00000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000098f10000, size 0 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_ipa_gsi_region@98f10000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000098f15000, size 0 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_gpu_region@98f15000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000099000000, size 1 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node pil_spss_region@99000000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x0000000099100000, size 20 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node cdsp_regions@99100000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Reserved memory: created DMA memory pool at 0x000000009e400000, size 20 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node qseecom_region@0x9e400000, compatible id shared-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x00000000a4c00000, size 60 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node cdsp_sec_regions@0xa4c00000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 I Removed memory: created DMA memory pool at 0x00000000af000000, size 16 MiB
+10-17 11:21:53.926     0     0 I OF      : reserved mem: initialized node ramdump_fb_region@af000000, compatible id removed-dma-pool
+10-17 11:21:53.926     0     0 D         : On node 0 totalpages: 1449897
+10-17 11:21:53.926     0     0 D DMA zone: 6271 pages used for memmap
+10-17 11:21:53.926     0     0 D DMA zone: 0 pages reserved
+10-17 11:21:53.926     0     0 D DMA zone: 401321 pages, LIFO batch:31
+10-17 11:21:53.926     0     0 D Normal zone: 16384 pages used for memmap
+10-17 11:21:53.926     0     0 D Normal zone: 1048576 pages, LIFO batch:31
+10-17 11:21:53.926     0     0 I psci    : probing for conduit method from DT.
+10-17 11:21:53.926     0     0 I psci    : PSCIv1.1 detected in firmware.
+10-17 11:21:53.926     0     0 I psci    : Using standard PSCI v0.2 function IDs
+10-17 11:21:53.926     0     0 I psci    : MIGRATE_INFO_TYPE not supported.
+10-17 11:21:53.926     0     0 I psci    : SMC Calling Convention v1.1
+10-17 11:21:53.926     0     0 I percpu  : Embedded 21 pages/cpu s48664 r8192 d29160 u86016
+10-17 11:21:53.926     0     0 D pcpu-alloc: s48664 r8192 d29160 u86016 alloc=21*4096
+10-17 11:21:53.926     0     0 D pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7
+10-17 11:21:53.926     0     0 I CPU features: kernel page table isolation disabled by kernel configuration
+10-17 11:21:53.926     0     0 I CPU features: detected: Hardware dirty bit management
+10-17 11:21:53.926     0     0 I         : Built 1 zonelists, mobility grouping on.  Total pages: 1427242
+10-17 11:21:53.926     0     0 I         : Kernel command line: ramoops_memreserve=4M rcupdate.rcu_expedited=1 rcu_nocbs=0-7 cgroup.memory=nokmem,nosocket noirqdebug ttyMSM0,115200n8 earlycon=msm_geni_serial,0xa90000 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=2048 androidboot.usbcontroller=a600000.dwc3 androidboot.selinux=permissive initcall_blacklist=ipa_module_init androidboot.verifiedbootstate=orange androidboot.keymaster=1  androidboot.bootdevice=1d84000.ufshc androidboot.fstab_suffix=default androidboot.boot_devices=soc/1d84000.ufshc androidboot.serialno=7037f63d androidboot.ramdump=disable androidboot.secureboot=1 androidboot.hwversion=6.19.0 androidboot.cpuid=0xa7c6e46f androidboot.hwc=GLOBAL androidboot.hwlevel=MP androidboot.product.hardware.sku=vayu androidboot.baseband=msm msm_drm.dsi_display0=dsi_j20s_36_02_0a_video_display: androidboot.ufsid=0x1CE andro
+10-17 11:21:53.926     0     0 I         : IRQ lockup detection disabled
+10-17 11:21:53.926     0     0 D         : blacklisting initcall ipa_module_init
+10-17 11:21:53.926     0     0 I         : PID hash table entries: 4096 (order: 3, 32768 bytes)
+10-17 11:21:53.926     0     0 I         : Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes)
+10-17 11:21:53.926     0     0 I         : Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes)
+10-17 11:21:53.926     0     0 I mem auto-init: stack:off, heap alloc:off, heap free:off
+10-17 11:21:53.926     0     0 I         : software IO TLB: mapped [mem 0xef400000-0xef800000] (4MB)
+10-17 11:21:53.926     0     0 I Memory  : 5282284K/5799588K available (22846K kernel code, 2530K rwdata, 12936K rodata, 4544K init, 9908K bss, 251064K reserved, 266240K cma-reserved)
+10-17 11:21:53.926     0     0 I SLUB    : HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+10-17 11:21:53.926     0     0 I         : Preemptible hierarchical RCU implementation.
+10-17 11:21:53.926     0     0 I         : RCU dyntick-idle grace-period acceleration is enabled.
+10-17 11:21:53.926     0     0 I         : All grace periods are expedited (rcu_expedited).
+10-17 11:21:53.926     0     0 I         : Tasks RCU enabled.
+10-17 11:21:53.926     0     0 I NR_IRQS : 64, nr_irqs: 64, preallocated irqs: 0
+10-17 11:21:53.926     0     0 I GICv3   : no VLPI support, no direct LPI support
+10-17 11:21:53.926     0     0 I         : PDC SM8150 initialized
+10-17 11:21:53.926     0     0 I         : Offload RCU callbacks from CPUs: 0-7.
+10-17 11:21:53.926     0     0 I arch_timer: cp15 and mmio timer(s) running at 19.20MHz (virt/virt).
+10-17 11:21:53.926     0     0 I clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x46d987e47, max_idle_ns: 440795202767 ns
+10-17 11:21:53.926     0     0 I sched_clock: 56 bits at 19MHz, resolution 52ns, wraps every 4398046511078ns
+10-17 11:21:53.926     0     0 I clocksource: Switched to clocksource arch_sys_counter
+10-17 11:21:53.928     0     0 I         : Calibrating delay loop (skipped), value calculated using timer frequency.. 38.00 BogoMIPS (lpj=64000)
+10-17 11:21:53.928     0     0 I pid_max : default: 32768 minimum: 301
+10-17 11:21:53.928     0     0 I         : Security Framework initialized
+10-17 11:21:53.928     0     0 I SELinux : Initializing.
+10-17 11:21:53.928     0     0 D SELinux : Starting in permissive mode
+10-17 11:21:53.928     0     0 I         : Mount-cache hash table entries: 16384 (order: 5, 131072 bytes)
+10-17 11:21:53.929     0     0 I         : Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes)
+10-17 11:21:53.934     0     0 W NOHZ    : local_softirq_pending 02
+10-17 11:21:53.935     0     0 I         : ASID allocator initialised with 65536 entries
+10-17 11:21:53.937     0     0 I         : Hierarchical SRCU implementation.
+10-17 11:21:53.944     0     0 I smp     : Bringing up secondary CPUs ...
+10-17 11:21:53.983     0     0 W         : spectrev2 mitigation disabled by kernel configuration
+10-17 11:21:53.983     0     0 I         : SSBD disabled by kernel configuration
+10-17 11:21:53.983     0     0 I CPU features: enabling workaround for Speculative Store Bypass Disable
+10-17 11:21:53.983     0     0 W CPU features: Unsupported CPU feature variation detected.
+10-17 11:21:54.013     0     0 I smp     : Brought up 1 node, 8 CPUs
+10-17 11:21:54.013     0     0 I SMP     : Total of 8 processors activated.
+10-17 11:21:54.013     0     0 I CPU features: detected: GIC system register CPU interface
+10-17 11:21:54.013     0     0 I CPU features: detected: Privileged Access Never
+10-17 11:21:54.013     0     0 I CPU features: detected: LSE atomic instructions
+10-17 11:21:54.013     0     0 I CPU features: detected: User Access Override
+10-17 11:21:54.013     0     0 I CPU features: detected: 32-bit EL0 Support
+10-17 11:21:54.013     0     0 I CPU features: detected: CRC32 instructions
+10-17 11:21:54.014     0     0 I         : CPU: All CPU(s) started at EL1
+10-17 11:21:54.014     0     0 I alternatives: patching kernel code
+10-17 11:21:54.077     0     0 I         : Registered cp15_barrier emulation handler
+10-17 11:21:54.077     0     0 I         : Registered setend emulation handler
+10-17 11:21:54.077     0     0 I clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+10-17 11:21:54.077     0     0 I         : futex hash table entries: 2048 (order: 5, 131072 bytes)
+10-17 11:21:54.082     0     0 I pinctrl core: initialized pinctrl subsystem
+10-17 11:21:54.082     0     0 W regulator: Failed to create debugfs directory
+10-17 11:21:54.082     0     0 I NET     : Registered protocol family 16
+10-17 11:21:54.083     0     0 I schedtune: configured to support 7 boost groups
+10-17 11:21:54.084     0     0 I cpuidle : using governor menu
+10-17 11:21:54.084     0     0 I cpuidle : using governor qcom
+10-17 11:21:54.084     0     0 I NET     : Registered protocol family 42
+10-17 11:21:54.087     0     0 I vdso    : 2 pages (1 code @ 00000000566a7290, 1 data @ 000000003bd6a431)
+10-17 11:21:54.087     0     0 I hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+10-17 11:21:54.087     0     0 I DMA     : preallocated 256 KiB pool for atomic allocations
+10-17 11:21:54.088     0     0 E         : Failed to create IPC log0
+10-17 11:21:54.088     0     0 E         : Failed to create IPC log1
+10-17 11:21:54.088     0     0 E         : Failed to create IPC log2
+10-17 11:21:54.088     0     0 E         : Failed to create IPC log3
+10-17 11:21:54.088     0     0 E         : Failed to create IPC log4
+10-17 11:21:54.088     0     0 I exit    : IPA_USB init success!
+10-17 11:21:54.932     0     0 E pstore  : allocate compression buffer error!
+10-17 11:21:54.932     0     0 I pstore  : Registered ramoops as persistent store backend
+10-17 11:21:54.932     0     0 I ramoops : attached 0x800000@0xa1600000, ecc: 16/0
+10-17 11:21:54.938     0     0 I spmi-0  : PMIC arbiter version v5 (0x50000000)
+10-17 11:21:54.939     0     0 I platform 4080000.qcom,mss: assigned reserved memory node modem_region@8e000000
+10-17 11:21:54.939     0     0 I platform 17300000.qcom,lpass: assigned reserved memory node pil_adsp_region@8be00000
+10-17 11:21:54.939     0     0 I platform 5c00000.qcom,ssc: assigned reserved memory node pil_slpi_region@97b00000
+10-17 11:21:54.939     0     0 I platform 188101c.qcom,spss: assigned reserved memory node pil_spss_region@99000000
+10-17 11:21:54.939     0     0 I msm_watchdog 17c10000.qcom,wdt: wdog absent resource not present
+10-17 11:21:54.944     0     0 E LCDB    : qpnp_lcdb_regulator_probe: Failed to parse dt rc=-517
+10-17 11:21:54.944     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 304
+10-17 11:21:54.944     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 305
+10-17 11:21:54.944     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 306
+10-17 11:21:54.945     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 307
+10-17 11:21:54.945     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 308
+10-17 11:21:54.945     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 309
+10-17 11:21:54.945     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 310
+10-17 11:21:54.945     0     0 E msm_watchdog 17c10000.qcom,wdt: Dump setup failed, id = 311
+10-17 11:21:54.945     0     0 I msm_watchdog 17c10000.qcom,wdt: MSM Watchdog Initialized
+10-17 11:21:54.945     0     0 I platform 9800000.qcom,npu: assigned reserved memory node pil_npu_region@8bd80000
+10-17 11:21:54.945     0     0 I platform 8300000.qcom,turing: assigned reserved memory node cdsp_regions@99100000
+10-17 11:21:54.945     0     0 I platform aae0000.qcom,venus: assigned reserved memory node pil_video_region@97600000
+10-17 11:21:54.946     0     0 I sps     : sps is ready.
+10-17 11:21:54.946     0     0 I platform soc: qcom,msm-adsprpc-mem: assigned reserved memory node adsp_region
+10-17 11:21:54.953     0     0 I platform 87900000.qseecom: assigned reserved memory node qseecom_region@0x9e400000
+10-17 11:21:54.970     0     0 E msm-dcc 10a2000.dcc_v2: DCC list passed 3
+10-17 11:21:54.971     0     0 I msm-dcc 10a2000.dcc_v2: All values written to enable
+10-17 11:21:54.973     0     0 I platform soc: qcom,ipa_fws: assigned reserved memory node pil_ipa_fw_region@98f00000
+10-17 11:21:54.973     0     0 I platform 88a7000.msm_tspp: assigned reserved memory node qseecom_region@0x9e400000
+10-17 11:21:54.974     0     0 E sm8150-pinctrl 3000000.pinctrl: invalid resource
+10-17 11:21:54.980     0     0 E regulator_proxy_consumer_register: regulator_get() failed for soc:rpmh-regulator-mmcxlvl, rc=-517
+10-17 11:21:54.980     0     0 I pm8150l_s6_level: supplied by pm8150l_s4_level
+10-17 11:21:54.980     0     0 I pm8150l_s6_level_ao: supplied by pm8150l_s4_level_ao
+10-17 11:21:54.981     0     0 I pm8150l_s4_mmcx_sup_level: supplied by pm8150l_s6_mmcx_sup_level
+10-17 11:21:54.981     0     0 I pm8150l_s5_level: supplied by pm8150l_s4_mmcx_sup_level
+10-17 11:21:54.984     0     0 E rpmh_regulator_probe: smpf2: could not find RPMh address for resource
+10-17 11:21:54.984     0     0 E rpmh_regulator_probe: ldof2: could not find RPMh address for resource
+10-17 11:21:54.984     0     0 E rpmh_regulator_probe: ldof5: could not find RPMh address for resource
+10-17 11:21:54.984     0     0 E rpmh_regulator_probe: ldof6: could not find RPMh address for resource
+10-17 11:21:55.002     0     0 I gpu_cx_gdsc: supplied by pm8150l_s6_level
+10-17 11:21:55.002     0     0 I gpu_gx_gdsc: supplied by pm8150l_s2_level
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu0
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1785600000 Hz, 824000 uv) on cpu0
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu1
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1785600000 Hz, 824000 uv) on cpu1
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu2
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1785600000 Hz, 824000 uv) on cpu2
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on cpu3
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1785600000 Hz, 824000 uv) on cpu3
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu4
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu4
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu5
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu5
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (710400000 Hz, 756000 uv) on cpu6
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (2419200000 Hz, 1012000 uv) on cpu6
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (825600000 Hz, 756000 uv) on cpu7
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (2956800000 Hz, 1004000 uv) on cpu7
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu0-cpu-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu4-cpu-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (300000000 Hz, 604000 uv) on soc:qcom,cpu7-cpu-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1612800000 Hz, 816000 uv) on soc:qcom,cpu0-cpu-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1612800000 Hz, 816000 uv) on soc:qcom,cpu4-cpu-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1612800000 Hz, 816000 uv) on soc:qcom,cdsp-cdsp-l3-lat
+10-17 11:21:55.003     0     0 I clk     : add_opp: Set OPP pair (1612800000 Hz, 816000 uv) on soc:qcom,cpu7-cpu-l3-lat
+10-17 11:21:55.004     0     0 I sched-energy: Sched-energy-costs installed from DT
+10-17 11:21:55.004     0     0 I cpufreq : driver osm-cpufreq up and running
+10-17 11:21:55.004     0     0 I clk     : clk_cpu_osm_driver_probe: OSM CPUFreq driver inited
+10-17 11:21:55.005     0     0 I qmp-aop-clk soc: qcom,aopclk: Registered clocks with AOP
+10-17 11:21:55.006     0     0 I clk-rpmh soc: qcom,rpmhclk: Registered RPMh clocks
+10-17 11:21:55.010     0     0 I gcc-sm8150 100000.qcom,gcc: Registered GCC clocks
+10-17 11:21:55.010     0     0 I gpu_cc_gmu_clk_src: set OPP pair(19200000 Hz: 49 uV) on 2c6a000.qcom,gmu
+10-17 11:21:55.010     0     0 I gpu_cc_gmu_clk_src: set OPP pair(500000000 Hz: 129 uV) on 2c6a000.qcom,gmu
+10-17 11:21:55.010     0     0 I gpu_cc-sm8150 2c90000.qcom,gpucc: Registered GPU CC clocks
+10-17 11:21:55.010     0     0 E AXI     : msm_bus_scale_register_client(): msm_bus_scale_register_client: Bus driver not ready.
+10-17 11:21:55.010     0     0 E video_cc-sm8150 ab00000.qcom,videocc: Unable to register for bw voting
+10-17 11:21:55.010     0     0 I KPI     : Bootloader start count = 76678
+10-17 11:21:55.010     0     0 I KPI     : Bootloader end count = 931605
+10-17 11:21:55.010     0     0 I KPI     : Bootloader load kernel count = 1266699708
+10-17 11:21:55.010     0     0 I KPI     : Kernel MPM timestamp = 974116
+10-17 11:21:55.010     0     0 I KPI     : Kernel MPM Clock frequency = 32768
+10-17 11:21:55.010     0     0 I socinfo_print: v0.15, id=339, ver=2.2, raw_id=165, raw_ver=3, hw_plat=47, hw_plat_ver=1638400
+10-17 11:21:55.010     0     0 I         : accessory_chip=0, hw_plat_subtype=0, pmic_model=65566, pmic_die_revision=196608 foundry_id=1 serial_number=2814829679 num_pmics=3 chip_family=0x56 raw_device_family=0x6 raw_device_number=0x3 nproduct_id=0x404 num_clusters=0x1 ncluster_array_offset=0xb0 num_defective_parts=0xc ndefective_parts_array_offset=0xb4 nmodem_supported=0xff
+10-17 11:21:55.010     0     0 E         : msm_bus_fabric_rpmh_init_driver
+10-17 11:21:55.010     0     0 E msm_bus : Probe started
+10-17 11:21:55.011     0     0 W msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+10-17 11:21:55.011     0     0 W msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+10-17 11:21:55.011     0     0 W msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+10-17 11:21:55.011     0     0 W msm_bus_device 16e0000.ad-hoc-bus: Bus type is missing
+10-17 11:21:55.011     0     0 E msm_bus : DT Parsing complete
+10-17 11:21:55.013     0     0 E msm_bus_fab_init_noc_ops: Invalid Bus type
+10-17 11:21:55.013     0     0 E msm_bus_fab_init_noc_ops: Invalid Bus type
+10-17 11:21:55.014     0     0 E msm_bus_fab_init_noc_ops: Invalid Bus type
+10-17 11:21:55.014     0     0 E msm_bus_fab_init_noc_ops: Invalid Bus type
+10-17 11:21:55.016     0     0 I actuator_rear_regulator: supplied by pm8150l_bob
+10-17 11:21:55.021     0     0 E register_client_adhoc: find path.src 161 dest 627
+10-17 11:21:55.021     0     0 E register_client_adhoc: Client handle 1 apps_smmu
+10-17 11:21:55.021     0     0 I arm-smmu 15000000.apps-smmu: non-coherent table walk
+10-17 11:21:55.021     0     0 I arm-smmu 15000000.apps-smmu: (IDR0.CTTW overridden by FW configuration)
+10-17 11:21:55.021     0     0 I arm-smmu 15000000.apps-smmu: stream matching with 94 register groups
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 161 dest 627
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 2 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 161 dest 627
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 3 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 22 dest 773
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 4 mnoc_hf_1_tbu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 154 dest 10070
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 5 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 22 dest 773
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 6 mnoc_hf_0_tbu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 154 dest 10070
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 7 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 161 dest 627
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 8 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 161 dest 627
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 9 apps_smmu
+10-17 11:21:55.022     0     0 E register_client_adhoc: find path.src 137 dest 772
+10-17 11:21:55.022     0     0 E register_client_adhoc: Client handle 10 mnoc_sf_0_tbu
+10-17 11:21:55.023     0     0 I arm-smmu 2ca0000.kgsl-smmu: non-coherent table walk
+10-17 11:21:55.023     0     0 I arm-smmu 2ca0000.kgsl-smmu: (IDR0.CTTW overridden by FW configuration)
+10-17 11:21:55.023     0     0 I arm-smmu 2ca0000.kgsl-smmu: stream matching with 6 register groups
+10-17 11:21:55.023     0     0 I vgaarb  : loaded
+10-17 11:21:55.023     0     0 I         : SCSI subsystem initialized
+10-17 11:21:55.023     0     0 I usbcore : registered new interface driver usbfs
+10-17 11:21:55.023     0     0 I usbcore : registered new interface driver hub
+10-17 11:21:55.023     0     0 I usbcore : registered new device driver usb
+10-17 11:21:55.023     0     0 W usb_phy_generic soc: usb_nop_phy: soc:usb_nop_phy supply vcc not found, using dummy regulator
+10-17 11:21:55.024     0     0 I         : xiaomi_touch_probe enter
+10-17 11:21:55.024     0     0 I xiaomi_touch_parse_dt touch,name: xiaomi-touch
+10-17 11:21:55.024     0     0 I         : xiaomi_touch_probe over
+10-17 11:21:55.024     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150@0:qcom,power-on@800: PMIC@SID0 Power-on reason: Triggered from Hard Reset and 'warm' boot
+10-17 11:21:55.024     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150@0:qcom,power-on@800: PMIC@SID0: Power-off reason: Triggered from KPDPWR_N (Long Power Key Hold)
+10-17 11:21:55.024     0     0 I input   : qpnp_pon as /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pm8150@0:qcom,power-on@800/input/input0
+10-17 11:21:55.025     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150b@2:qcom,power-on@800: PMIC@SID2 Power-on reason: Triggered from CBL (External Power Supply) and 'warm' boot
+10-17 11:21:55.025     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150b@2:qcom,power-on@800: PMIC@SID2: Power-off reason: Triggered from SOFT (Software)
+10-17 11:21:55.025     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150l@4:qcom,power-on@800: PMIC@SID4 Power-on reason: Triggered from PON1 (Secondary PMIC) and 'warm' boot
+10-17 11:21:55.025     0     0 I qcom,qpnp-power-on c440000.qcom,spmi: qcom,pm8150l@4:qcom,power-on@800: PMIC@SID4: Power-off reason: Triggered from SOFT (Software)
+10-17 11:21:55.025     0     0 I media   : Linux media interface: v0.10
+10-17 11:21:55.025     0     0 I         : Linux video capture interface: v2.00
+10-17 11:21:55.026     0     0 I thermal_sys: quiet_therm board sensor:
+10-17 11:21:55.027     0     0 E virt zone: sensor[gpuss-1-usr] read error:-22
+10-17 11:21:55.027     0     0 W thermal_zone32: failed to read out thermal zone (-22)
+10-17 11:21:55.027     0     0 E tsens_tm_probe: unable to create IPC Logging 0 for tsens 0x000000000c263000
+10-17 11:21:55.027     0     0 E tsens_tm_probe: unable to create IPC Logging 1 for tsens 0x000000000c263000
+10-17 11:21:55.027     0     0 E tsens_tm_probe: unable to create IPC Logging 2 for tsens 0x000000000c263000
+10-17 11:21:55.028     0     0 E tsens_tm_probe: unable to create IPC Logging 0 for tsens 0x000000000c265000
+10-17 11:21:55.028     0     0 E tsens_tm_probe: unable to create IPC Logging 1 for tsens 0x000000000c265000
+10-17 11:21:55.028     0     0 E tsens_tm_probe: unable to create IPC Logging 2 for tsens 0x000000000c265000
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@22: assigned reserved memory node adsp_region
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@26: assigned reserved memory node user_contig_region
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@27: assigned reserved memory node qseecom_region@0x9e400000
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@19: assigned reserved memory node qseecom_ta_region
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@13: assigned reserved memory node sp_region
+10-17 11:21:55.029     0     0 I platform soc: qcom,ion:qcom,ion-heap@10: assigned reserved memory node secure_display_region
+10-17 11:21:55.029     0     0 I         : ION heap system created
+10-17 11:21:55.030     0     0 I         : ION heap adsp created at 0x00000000fac00000 with size 1000000
+10-17 11:21:55.030     0     0 I         : ION heap user_contig created at 0x00000000fbc00000 with size 1000000
+10-17 11:21:55.030     0     0 I         : ION heap qsecom created at 0x000000009e400000 with size 1400000
+10-17 11:21:55.030     0     0 I         : ION heap qsecom_ta created at 0x00000000ef800000 with size 1000000
+10-17 11:21:55.030     0     0 I         : ION heap spss created at 0x00000000fcc00000 with size 800000
+10-17 11:21:55.030     0     0 I         : ION heap secure_display created at 0x00000000f0c00000 with size a000000
+10-17 11:21:55.066     0     0 I platform soc: qcom,ion:qcom,ion-heap@14: ion_secure_carveout: creating heap@0xa4c00000, size 0x3c00000
+10-17 11:21:55.066     0     0 I         : ION heap secure_carveout created
+10-17 11:21:55.066     0     0 I         : ION heap secure_heap created
+10-17 11:21:55.067     0     0 E qupv3_geni_se 8c0000.qcom,qupv3_0_geni_se: geni_se_probe Failed to allocate log context
+10-17 11:21:55.067     0     0 I iommu   : Adding device 8c0000.qcom,qupv3_0_geni_se:qcom,iommu_qupv3_0_geni_se_cb to group 0
+10-17 11:21:55.067     0     0 E qupv3_geni_se ac0000.qcom,qupv3_1_geni_se: geni_se_probe Failed to allocate log context
+10-17 11:21:55.067     0     0 I iommu   : Adding device ac0000.qcom,qupv3_1_geni_se:qcom,iommu_qupv3_1_geni_se_cb to group 1
+10-17 11:21:55.067     0     0 E qupv3_geni_se cc0000.qcom,qupv3_2_geni_se: geni_se_probe Failed to allocate log context
+10-17 11:21:55.067     0     0 I iommu   : Adding device cc0000.qcom,qupv3_2_geni_se:qcom,iommu_qupv3_2_geni_se_cb to group 2
+10-17 11:21:55.067     0     0 I PMIC@SID2: PM8150B v2.0 options: 0, 0, 0, 0
+10-17 11:21:55.067     0     0 I PMIC@SID4: PM8150L v3.0 options: 0, 0, 0, 0
+10-17 11:21:55.067     0     0 D         : initcall ipa_module_init blacklisted
+10-17 11:21:55.067     0     0 I         : SDAM base=0xb100 size=128 registered successfully
+10-17 11:21:55.067     0     0 I         : Advanced Linux Sound Architecture Driver Initialized.
+10-17 11:21:55.067     0     0 I Bluetooth: Core ver 2.22
+10-17 11:21:55.067     0     0 I NET     : Registered protocol family 31
+10-17 11:21:55.067     0     0 I Bluetooth: HCI device and connection manager initialized
+10-17 11:21:55.067     0     0 I Bluetooth: HCI socket layer initialized
+10-17 11:21:55.067     0     0 I Bluetooth: L2CAP socket layer initialized
+10-17 11:21:55.067     0     0 I Bluetooth: SCO socket layer initialized
+10-17 11:21:55.068     0     0 I NetLabel: Initializing
+10-17 11:21:55.068     0     0 I NetLabel: domain hash size = 128
+10-17 11:21:55.068     0     0 I NetLabel: protocols = UNLABELED CIPSOv4 CALIPSO
+10-17 11:21:55.068     0     0 I NetLabel: unlabeled traffic allowed by default
+10-17 11:21:55.068     0     0 F pcie    : pcie_init.
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie0-short
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie0-long
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie0-dump
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie1-short
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie1-long
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie1-dump
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie2-short
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie2-long
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie2-dump
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie3-short
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie3-long
+10-17 11:21:55.068     0     0 E pcie_init: unable to create IPC log context for pcie3-dump
+10-17 11:21:55.068     0     0 W pci-msm 1c00000.qcom,pcie: 1c00000.qcom,pcie supply vreg-3.3 not found, using dummy regulator
+10-17 11:21:55.068     0     0 W pci-msm 1c00000.qcom,pcie: 1c00000.qcom,pcie supply gdsc-smmu not found, using dummy regulator
+10-17 11:21:55.068     0     0 E msm_pcie_get_resources: Could not get required GPIO perst-gpio
+10-17 11:21:55.068     0     0 E msm_pcie_probe: PCIe: Driver probe failed for RC0:-2
+10-17 11:21:55.068     0     0 W pci-msm : probe of 1c00000.qcom,pcie failed with error -2
+10-17 11:21:55.068     0     0 E pci-msm 1c08000.qcom,pcie: prop pinctrl-0 index 2 invalid phandle
+10-17 11:21:55.068     0     0 W pci-msm : probe of 1c08000.qcom,pcie failed with error -22
+10-17 11:21:55.068     0     0 E register_client_adhoc: find path.src 1 dest 590
+10-17 11:21:55.069     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.069     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.069     0     0 E register_client_adhoc: find path.src 22 dest 512
+10-17 11:21:55.069     0     0 E register_client_adhoc: find path.src 23 dest 512
+10-17 11:21:55.069     0     0 E register_client_adhoc: Client handle 11 bus-proxy-client
+10-17 11:21:55.070     0     0 I LCDB    : qpnp_lcdb_regulator_probe: LCDB module successfully registered! lcdb_en=1 ldo_voltage=5500mV ncp_voltage=5500mV bst_voltage=5650mV
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=0 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=1 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=2 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=3 eff=488 [freq=300000 cap=50 power_d0=80] -> [freq=1785600 cap=295 power_d0=187]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=4 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=5 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=6 eff=1024 [freq=710400 cap=247 power_d0=139] -> [freq=2419200 cap=838 power_d0=966]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: cpu=7 eff=1024 [freq=825600 cap=286 power_d0=171] -> [freq=2956800 cap=1024 power_d0=1285]
+10-17 11:21:55.070     0     0 I sched-energy energy-costs: Sched-energy-costs capacity updated
+10-17 11:21:55.070     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.070     0     0 E register_client_adhoc: Client handle 12 bps_gdsc_ahb
+10-17 11:21:55.070     0     0 I bps_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.071     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.071     0     0 E register_client_adhoc: Client handle 13 ipe_0_gdsc_ahb
+10-17 11:21:55.071     0     0 I ipe_0_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.071     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.071     0     0 E register_client_adhoc: Client handle 14 ipe_1_gdsc_ahb
+10-17 11:21:55.071     0     0 I ipe_1_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.071     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.071     0     0 E register_client_adhoc: Client handle 15 ife_0_gdsc_ahb
+10-17 11:21:55.072     0     0 I ife_0_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.072     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.072     0     0 E register_client_adhoc: Client handle 16 ife_1_gdsc_ahb
+10-17 11:21:55.072     0     0 I ife_1_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.072     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.072     0     0 E register_client_adhoc: Client handle 17 titan_top_gdsc_ahb
+10-17 11:21:55.072     0     0 I titan_top_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.072     0     0 E register_client_adhoc: find path.src 1 dest 590
+10-17 11:21:55.072     0     0 E register_client_adhoc: Client handle 18 mdss_core_gdsc_ahb
+10-17 11:21:55.072     0     0 I mdss_core_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.072     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.073     0     0 E register_client_adhoc: Client handle 19 mvsc_gdsc_ahb
+10-17 11:21:55.073     0     0 I mvsc_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.073     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.073     0     0 E register_client_adhoc: Client handle 20 mvs0_gdsc_ahb
+10-17 11:21:55.073     0     0 I mvs0_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.073     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.073     0     0 E register_client_adhoc: Client handle 21 mvs1_gdsc_ahb
+10-17 11:21:55.073     0     0 I mvs1_gdsc: supplied by pm8150l_s5_level
+10-17 11:21:55.073     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.074     0     0 E register_client_adhoc: Client handle 22 clk_camcc_debugfs
+10-17 11:21:55.074     0     0 I cam_cc_bps_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac6f000.qcom,bps
+10-17 11:21:55.074     0     0 I cam_cc_bps_clk_src: set OPP pair(600000000 Hz: 257 uV) on ac6f000.qcom,bps
+10-17 11:21:55.074     0     0 I cam_cc_cci_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac4a000.qcom,cci
+10-17 11:21:55.074     0     0 I cam_cc_cci_0_clk_src: set OPP pair(37500000 Hz: 65 uV) on ac4a000.qcom,cci
+10-17 11:21:55.074     0     0 I cam_cc_cci_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac4b000.qcom,cci
+10-17 11:21:55.074     0     0 I cam_cc_cci_1_clk_src: set OPP pair(37500000 Hz: 65 uV) on ac4b000.qcom,cci
+10-17 11:21:55.074     0     0 I cam_cc_csi0phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac65000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi0phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac65000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi1phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac66000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi1phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac66000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi2phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac67000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi2phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac67000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi3phytimer_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac68000.qcom,csiphy
+10-17 11:21:55.074     0     0 I cam_cc_csi3phytimer_clk_src: set OPP pair(300000000 Hz: 65 uV) on ac68000.qcom,csiphy
+10-17 11:21:55.075     0     0 I cam_cc_icp_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac00000.qcom,a5
+10-17 11:21:55.075     0     0 I cam_cc_icp_clk_src: set OPP pair(600000000 Hz: 193 uV) on ac00000.qcom,a5
+10-17 11:21:55.075     0     0 I cam_cc_ife_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on acaf000.qcom,vfe0
+10-17 11:21:55.075     0     0 I cam_cc_ife_0_clk_src: set OPP pair(950000000 Hz: 385 uV) on acaf000.qcom,vfe0
+10-17 11:21:55.075     0     0 I cam_cc_ife_0_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acb3000.qcom,csid0
+10-17 11:21:55.075     0     0 I cam_cc_ife_0_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acb3000.qcom,csid0
+10-17 11:21:55.075     0     0 I cam_cc_ife_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on acb6000.qcom,vfe1
+10-17 11:21:55.075     0     0 I cam_cc_ife_1_clk_src: set OPP pair(950000000 Hz: 385 uV) on acb6000.qcom,vfe1
+10-17 11:21:55.075     0     0 I cam_cc_ife_1_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acba000.qcom,csid1
+10-17 11:21:55.075     0     0 I cam_cc_ife_1_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acba000.qcom,csid1
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on acc4000.qcom,vfe-lite0
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_0_clk_src: set OPP pair(600000000 Hz: 257 uV) on acc4000.qcom,vfe-lite0
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_0_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on acc8000.qcom,csid-lite0
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_0_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on acc8000.qcom,csid-lite0
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_1_clk_src: set OPP pair(19200000 Hz: 49 uV) on accb000.qcom,vfe-lite1
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_1_clk_src: set OPP pair(600000000 Hz: 257 uV) on accb000.qcom,vfe-lite1
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_1_csid_clk_src: set OPP pair(19200000 Hz: 49 uV) on accf000.qcom,csid-lite1
+10-17 11:21:55.075     0     0 I cam_cc_ife_lite_1_csid_clk_src: set OPP pair(600000000 Hz: 257 uV) on accf000.qcom,csid-lite1
+10-17 11:21:55.075     0     0 I cam_cc_ipe_0_clk_src: set OPP pair(19200000 Hz: 49 uV) on ac87000.qcom,ipe0
+10-17 11:21:55.076     0     0 I cam_cc_ipe_0_clk_src: set OPP pair(600000000 Hz: 257 uV) on ac87000.qcom,ipe0
+10-17 11:21:55.076     0     0 I cam_cc-sm8150 ad00000.qcom,camcc: Registered CAM CC clocks
+10-17 11:21:55.077     0     0 E register_client_adhoc: find path.src 1 dest 590
+10-17 11:21:55.077     0     0 E register_client_adhoc: Client handle 23 clk_dispcc_debugfs
+10-17 11:21:55.077     0     0 W         : PLL is already enabled. Skipping configuration.
+10-17 11:21:55.078     0     0 I disp_cc-sm8150 af00000.qcom,dispcc: Registered Display CC clocks
+10-17 11:21:55.080     0     0 I npu_cc-sm8150 9910000.qcom,npucc: Registered NPU CC clocks
+10-17 11:21:55.080     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.080     0     0 E register_client_adhoc: Client handle 24 clk_videocc_debugfs
+10-17 11:21:55.080     0     0 I video_cc-sm8150 ab00000.qcom,videocc: Registered Video CC clocks
+10-17 11:21:55.080     0     0 I clocksource: Switched to clocksource arch_sys_counter
+10-17 11:21:55.097     0     0 I VFS     : Disk quotas dquot_6.6.0
+10-17 11:21:55.097     0     0 I VFS     : Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+10-17 11:21:55.098     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:55.098     0     0 E register_client_adhoc: find path.src 1 dest 596
+10-17 11:21:55.098     0     0 E register_client_adhoc: find path.src 1 dest 590
+10-17 11:21:55.098     0     0 E register_client_adhoc: Client handle 25 clk_measure
+10-17 11:21:55.099     0     0 I mdss_pll_probe: MDSS pll label = MDSS DSI 0 PLL
+10-17 11:21:55.099     0     0 I mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 0 PLL PLL SSC enabled
+10-17 11:21:55.099     0     0 I dsi_pll_clock_register_7nm: Registered DSI PLL ndx=0, clocks successfully
+10-17 11:21:55.099     0     0 I mdss_pll_probe: MDSS pll label = MDSS DSI 1 PLL
+10-17 11:21:55.099     0     0 I mdss_pll_probe: mdss_pll_probe: label=MDSS DSI 1 PLL PLL SSC enabled
+10-17 11:21:55.105     0     0 I dsi_pll_clock_register_7nm: Registered DSI PLL ndx=1, clocks successfully
+10-17 11:21:55.105     0     0 I mdss_pll_probe: MDSS pll label = MDSS DP PLL
+10-17 11:21:55.105     0     0 E mdss_pll_util_parse_dt_supply: no supply entry present
+10-17 11:21:55.107     0     0 I NET     : Registered protocol family 2
+10-17 11:21:55.108     0     0 I         : IP idents hash table entries: 131072 (order: 8, 1048576 bytes)
+10-17 11:21:55.109     0     0 I         : TCP established hash table entries: 65536 (order: 7, 524288 bytes)
+10-17 11:21:55.109     0     0 I         : TCP bind hash table entries: 65536 (order: 8, 1048576 bytes)
+10-17 11:21:55.109     0     0 I TCP     : Hash tables configured (established 65536 bind 65536)
+10-17 11:21:55.109     0     0 I         : UDP hash table entries: 4096 (order: 5, 131072 bytes)
+10-17 11:21:55.109     0     0 I         : UDP-Lite hash table entries: 4096 (order: 5, 131072 bytes)
+10-17 11:21:55.109     0     0 I NET     : Registered protocol family 1
+10-17 11:21:55.109     0     0 D PCI     : CLS 0 bytes, default 64
+10-17 11:21:55.110     0     0 I         : Trying to unpack rootfs image as initramfs...
+10-17 11:21:57.531     0     0 I         : Freeing initrd memory: 33216K
+10-17 11:21:57.532     0     0 I hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+10-17 11:21:57.537     0     0 I audit   : initializing netlink subsys (disabled)
+01-01 07:00:03.610   546   546 I [1003]  : type=2000 audit(0.0:1): state=initialized audit_enabled=0 res=1
+01-01 07:00:03.610   546   546 W auditd  : type=2000 audit(0.0:1): state=initialized audit_enabled=0 res=1
+10-17 11:21:57.537     0     0 I         : Initialise system trusted keyrings
+10-17 11:21:57.537     0     0 I workingset: timestamp_bits=45 max_order=21 bucket_order=0
+10-17 11:21:57.538     0     0 I ntfs    : driver 2.1.32 [Flags: R/W].
+10-17 11:21:57.538     0     0 I         : fuse init (API version 7.27)
+10-17 11:21:57.538     0     0 D SELinux : Registering netfilter hooks
+10-17 11:21:57.542     0     0 I         : Key type asymmetric registered
+10-17 11:21:57.542     0     0 I         : Asymmetric key parser 'x509' registered
+10-17 11:21:57.542     0     0 I         : Block layer SCSI generic (bsg) driver version 0.4 loaded (major 246)
+10-17 11:21:57.542     0     0 I         : io scheduler noop registered
+10-17 11:21:57.542     0     0 I         : io scheduler deadline registered
+10-17 11:21:57.542     0     0 I         : io scheduler cfq registered (default)
+10-17 11:21:57.542     0     0 I         : io scheduler mq-deadline registered
+10-17 11:21:57.542     0     0 I         : io scheduler kyber registered
+10-17 11:21:57.547     0     0 I qpnp_lpg_parse_dt: lut pattern switch disable
+10-17 11:21:57.600     0     0 I iommu   : Adding device 800000.qcom,gpi-dma to group 3
+10-17 11:21:57.601     0     0 I iommu   : Adding device a00000.qcom,gpi-dma to group 4
+10-17 11:21:57.602     0     0 I iommu   : Adding device c00000.qcom,gpi-dma to group 5
+10-17 11:21:57.604     0     0 E icnss   : Unable to create log context
+10-17 11:21:57.604     0     0 E icnss   : Unable to create log long context
+10-17 11:21:57.605     0     0 I memshare_child soc: qcom,memshare:qcom,client_1: for memshare_GPS segments only will be dumped.
+10-17 11:21:57.605     0     0 I iommu   : Adding device 18800000.qcom,icnss to group 6
+10-17 11:21:57.605     0     0 I memshare_child soc: qcom,memshare:qcom,client_2: for memshare_FTM segments only will be dumped.
+10-17 11:21:57.605     0     0 I icnss   : Recursive recovery allowed for WLAN
+10-17 11:21:57.611     0     0 I memshare_child soc: qcom,memshare:qcom,client_3: for memshare_DIAG segments only will be dumped.
+10-17 11:21:57.612     0     0 I icnss 18800000.qcom,icnss: for wcss_msa0 segments only will be dumped.
+10-17 11:21:57.612     0     0 I icnss   : Platform driver probed successfully
+10-17 11:21:57.613     0     0 E register_client_adhoc: find path.src 125 dest 512
+10-17 11:21:57.613     0     0 E register_client_adhoc: Client handle 26 scm_pas
+10-17 11:21:57.613     0     0 I subsys-pil-tz 9800000.qcom,npu: for npu segments only will be dumped.
+10-17 11:21:57.614     0     0 E register_client_adhoc: find path.src 154 dest 10070
+10-17 11:21:57.614     0     0 E register_client_adhoc: Client handle 27 pil-cdsp
+10-17 11:21:57.614     0     0 E register_client_adhoc: find path.src 63 dest 512
+10-17 11:21:57.614     0     0 E register_client_adhoc: Client handle 28 pil-venus
+10-17 11:21:57.614     0     0 I subsys-pil-tz soc: qcom,ipa_fws: for ipa_fws segments only will be dumped.
+10-17 11:21:57.614     0     0 I subsys-pil-tz soc: qcom,kgsl-hyp: for a640_zap segments only will be dumped.
+10-17 11:21:57.614     0     0 I spcom   : spcom_init: spcom driver version 2.1 23-April-2018.
+10-17 11:21:57.615     0     0 E qiib_driver_data_init: unable to create logging context
+10-17 11:21:57.615     0     0 I smp2p_sleepstate soc: qcom,smp2p_sleepstate: got smp2p-sleepstate-in irq 553
+10-17 11:21:57.617     0     0 I msm_geni_serial c8c000.qcom,qup_uart: Wakeup byte 0xfd
+10-17 11:21:57.617     0     0 I msm_geni_serial c8c000.qcom,qup_uart: Serial port0 added.FifoSize 64 is_console0
+10-17 11:21:57.617     0     0 I c8c000.qcom,qup_uart: ttyHS0 at MMIO 0xc8c000 (irq = 508, base_baud = 0) is a MSM
+10-17 11:21:57.617     0     0 I msm_geni_serial_init: Driver initialized
+10-17 11:21:57.617     0     0 E register_client_adhoc: find path.src 1 dest 618
+10-17 11:21:57.618     0     0 E register_client_adhoc: Client handle 29 msm-rng-noc
+10-17 11:21:57.620     0     0 I diag    : Pcie registration initiated for id: 0
+10-17 11:21:57.620     0     0 E diag    : diag_pcie_register: failed registering pcie channels
+10-17 11:21:57.620     0     0 E diag    : MUX: unable to register pcie operations for proc: 0, err: -22
+10-17 11:21:57.620     0     0 E diag    : MUX: unable to register PCIe operations, continuing with USB registrations for proc: 0, err: -22
+10-17 11:21:57.624     0     0 E diag    : Unable to register with PCIE, id: 1
+10-17 11:21:57.624     0     0 E diag    : MUX: unable to register pcie operations for proc: 1, err: -5
+10-17 11:21:57.624     0     0 E diag    : MUX: unable to register PCIe operations, continuing with USB registrations for proc: 1, err: -5
+10-17 11:21:57.625     0     0 E register_client_adhoc: find path.src 20003 dest 20515
+10-17 11:21:57.625     0     0 E register_client_adhoc: find path.src 20004 dest 20515
+10-17 11:21:57.625     0     0 E register_client_adhoc: Client handle 30 disp_rsc_mnoc
+10-17 11:21:57.625     0     0 E register_client_adhoc: find path.src 20001 dest 20513
+10-17 11:21:57.625     0     0 E register_client_adhoc: Client handle 31 disp_rsc_llcc
+10-17 11:21:57.625     0     0 E register_client_adhoc: find path.src 20000 dest 20512
+10-17 11:21:57.625     0     0 E register_client_adhoc: Client handle 32 disp_rsc_ebi
+10-17 11:21:57.625     0     0 I [sde_rsc_hw:rsc_hw_init:714]: sde rsc init successfully done
+10-17 11:21:57.625     0     0 I [sde_rsc:sde_rsc_probe:1911]: sde rsc index:0 probed successfully
+10-17 11:21:57.626     0     0 W dsi_phy ae94400.qcom,mdss_dsi_phy0: ae94400.qcom,mdss_dsi_phy0 supply gdsc not found, using dummy regulator
+10-17 11:21:57.626     0     0 I msm-dsi-phy: [dsi_phy_driver_probe] Probe successful for dsi-phy-0
+10-17 11:21:57.626     0     0 W dsi_phy ae96400.qcom,mdss_dsi_phy0: ae96400.qcom,mdss_dsi_phy0 supply gdsc not found, using dummy regulator
+10-17 11:21:57.626     0     0 I msm-dsi-phy: [dsi_phy_driver_probe] Probe successful for dsi-phy-1
+10-17 11:21:57.626     0     0 E AXI     : get_pdata(): Error: Client name not found
+10-17 11:21:57.626     0     0 E AXI     : msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+10-17 11:21:57.626     0     0 I dsi-ctrl: [dsi_ctrl_dev_probe] Probe successful for dsi-ctrl-0
+10-17 11:21:57.626     0     0 E AXI     : get_pdata(): Error: Client name not found
+10-17 11:21:57.626     0     0 E AXI     : msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+10-17 11:21:57.626     0     0 I dsi-ctrl: [dsi_ctrl_dev_probe] Probe successful for dsi-ctrl-1
+10-17 11:21:57.626     0     0 E OF      : graph: no port node found in /soc/qcom,dsi-display-primary
+10-17 11:21:57.626     0     0 W msm-dsi-panel: [dsi_panel_parse_triggers:1160] [xiaomi 36 02 0a video mode dsc dsi panel] fallback to default te-pin-select
+10-17 11:21:57.626     0     0 I msm-dsi-panel: [dsi_panel_parse_panel_mode:1678] dsi_panel_parse_panel_mode: panel operating mode switch feature disabled
+10-17 11:21:57.626     0     0 E msm-dsi-panel: [dsi_panel_parse_qsync_caps:1361] [xiaomi 36 02 0a video mode dsc dsi panel] qsync min fps not defined rc:-22
+10-17 11:21:57.626     0     0 E msm-dsi-panel: [dsi_panel_parse_reset_sequence:2153] RESET SEQ LENGTH = 24
+10-17 11:21:57.626     0     0 I msm-dsi-panel: [dsi_panel_parse_misc_features:2203] dsi_panel_parse_misc_features: ulps feature enabled
+10-17 11:21:57.626     0     0 I msm-dsi-panel: [dsi_panel_parse_misc_features:2209] dsi_panel_parse_misc_features: ulps during suspend feature disabled
+10-17 11:21:57.626     0     0 E msm-dsi-display: [dsi_display_clocks_init] failed to get src_byte_clk0, rc=-2
+10-17 11:21:57.626     0     0 E msm-dsi-display: [dsi_display_clocks_init] failed to get src_pixel_clk0, rc=-2
+10-17 11:21:57.626     0     0 E msm-dsi-display: [dsi_display_clocks_init] failed to get shadow_byte_clk0, rc=-2
+10-17 11:21:57.626     0     0 E msm-dsi-display: [dsi_display_clocks_init] failed to get shadow_pixel_clk0, rc=-2
+10-17 11:21:57.628     0     0 I iommu   : Adding device ae00000.qcom,mdss_mdp to group 7
+10-17 11:21:57.629     0     0 I brd     : module loaded
+10-17 11:21:57.630     0     0 I iommu   : Adding device 2c6a000.qcom,gmu:gmu_user to group 8
+10-17 11:21:57.630     0     0 I loop    : module loaded
+10-17 11:21:57.630     0     0 I zram    : Added device: zram0
+10-17 11:21:57.631     0     0 I iommu   : Adding device 2c6a000.qcom,gmu:gmu_kernel to group 9
+10-17 11:21:57.633     0     0 E register_client_adhoc: find path.src 26 dest 512
+10-17 11:21:57.633     0     0 E register_client_adhoc: Client handle 33 grp3d
+10-17 11:21:57.633     0     0 E register_client_adhoc: find path.src 26 dest 10036
+10-17 11:21:57.633     0     0 E register_client_adhoc: Client handle 34 cnoc
+10-17 11:21:57.633     0     0 E query_client_usecase_all: query_start
+10-17 11:21:57.634     0     0 E query_client_usecase_all: query_start
+10-17 11:21:57.634     0     0 E register_client_adhoc: find path.src 1 dest 598
+10-17 11:21:57.634     0     0 E register_client_adhoc: Client handle 35 ahbpath
+10-17 11:21:57.635     0     0 I iommu   : Adding device 2ca0000.qcom,kgsl-iommu:gfx3d_user to group 10
+10-17 11:21:57.635     0     0 I iommu   : Adding device 2ca0000.qcom,kgsl-iommu:gfx3d_secure to group 11
+10-17 11:21:57.657     0     0 I QSEECOM : qseecom_probe: qseecom.qsee_version = 0x1400000
+10-17 11:21:57.657     0     0 W QSEECOM : qseecom_retrieve_ce_data: Device does not support PFE
+10-17 11:21:57.657     0     0 I QSEECOM : qseecom_probe: no-clock-support=0x1
+10-17 11:21:57.657     0     0 W QSEECOM : qseecom_probe: qseecom.qsee_reentrancy_support = 2
+10-17 11:21:57.657     0     0 E AXI     : get_pdata(): Error: Client name not found
+10-17 11:21:57.657     0     0 E AXI     : msm_bus_cl_get_pdata(): client has to provide missing entry for successful registration
+10-17 11:21:57.657     0     0 W QSEECOM : qseecom_probe: qseecom.whitelist_support = 1
+10-17 11:21:57.657     0     0 E QSEECOM : qseecom_probe: Unable to register bus client
+10-17 11:21:57.658     0     0 I iommu   : Adding device 1de0000.qcedev to group 12
+10-17 11:21:57.658     0     0 E register_client_adhoc: find path.src 125 dest 512
+10-17 11:21:57.658     0     0 E register_client_adhoc: Client handle 36 qcedev-noc
+10-17 11:21:57.658     0     0 I QCE50   : __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+10-17 11:21:57.659     0     0 I qce 1de0000.qcedev: QTI Crypto 5.4.2 device found @0x1de0000
+10-17 11:21:57.659     0     0 E sps_register_bam_device: unable to create IPC Logging 0 for bam 0x0000000001dc4000
+10-17 11:21:57.659     0     0 E sps_register_bam_device: unable to create IPC Logging 1 for bam 0x0000000001dc4000
+10-17 11:21:57.659     0     0 E sps_register_bam_device: unable to create IPC Logging 2 for bam 0x0000000001dc4000
+10-17 11:21:57.659     0     0 E sps_register_bam_device: unable to create IPC Logging 3 for bam 0x0000000001dc4000
+10-17 11:21:57.659     0     0 E sps_register_bam_device: unable to create IPC Logging 4 for bam 0x0000000001dc4000
+10-17 11:21:57.659     0     0 I sps     : BAM 0x0000000001dc4000 is registered.
+10-17 11:21:57.659     0     0 I sps     : BAM 0x0000000001dc4000 (va:0x000000004d615cf3) enabled: ver:0x27, number of pipes:16
+10-17 11:21:57.659     0     0 I QCE50   : qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 124
+10-17 11:21:57.660     0     0 I iommu   : Adding device 1de0000.qcedev:qcom_cedev_ns_cb to group 13
+10-17 11:21:57.660     0     0 I         : qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_ns_cb and create mapping
+10-17 11:21:57.660     0     0 I         : qcedev_setup_context_bank Context Bank name:ns_context, is_secure:0, start_addr:0x60000000
+10-17 11:21:57.660     0     0 I iommu   : Adding device 1de0000.qcedev:qcom_cedev_s_cb to group 14
+10-17 11:21:57.662     0     0 I         : qcedev_setup_context_bank Attached 1de0000.qcedev:qcom_cedev_s_cb and create mapping
+10-17 11:21:57.662     0     0 I         : qcedev_setup_context_bank Context Bank name:secure_context, is_secure:1, start_addr:0xa0000000
+10-17 11:21:57.662     0     0 I iommu   : Adding device 1de0000.qcrypto to group 15
+10-17 11:21:57.662     0     0 E register_client_adhoc: find path.src 125 dest 512
+10-17 11:21:57.662     0     0 E register_client_adhoc: Client handle 37 qcrypto-noc
+10-17 11:21:57.663     0     0 I QCE50   : __qce_get_device_tree_data: CE operating frequency is not defined, setting to default 100MHZ
+10-17 11:21:57.663     0     0 I qcrypto 1de0000.qcrypto: QTI Crypto 5.4.2 device found @0x1de0000
+10-17 11:21:57.663     0     0 I QCE50   : qce_sps_init:  QTI MSM CE-BAM at 0x0000000001dc4000 irq 124
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-ecb-aes
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-cbc-aes
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-ctr-aes
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-ecb-des
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-cbc-des
+10-17 11:21:57.664     0     0 I qcrypto 1de0000.qcrypto: qcrypto-ecb-3des
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-cbc-3des
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-xts-aes
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-sha1
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-sha256
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-aes
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-des
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha1-cbc-3des
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-aes
+10-17 11:21:57.665     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-des
+10-17 11:21:57.666     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aead-hmac-sha256-cbc-3des
+10-17 11:21:57.666     0     0 I qcrypto 1de0000.qcrypto: qcrypto-hmac-sha1
+10-17 11:21:57.666     0     0 I qcrypto 1de0000.qcrypto: qcrypto-hmac-sha256
+10-17 11:21:57.666     0     0 I qcrypto 1de0000.qcrypto: qcrypto-aes-ccm
+10-17 11:21:57.666     0     0 I qcrypto 1de0000.qcrypto: qcrypto-rfc4309-aes-ccm
+10-17 11:21:57.667     0     0 I         : SCSI Media Changer driver v0.25
+10-17 11:21:57.667     0     0 W ufshcd-qcom 1d84000.ufshc: no vccq2-voltage-level property.
+10-17 11:21:57.670     0     0 E register_client_adhoc: find path.src 123 dest 512
+10-17 11:21:57.670     0     0 E register_client_adhoc: find path.src 1 dest 757
+10-17 11:21:57.670     0     0 E register_client_adhoc: Client handle 38 ufshc_mem
+10-17 11:21:57.671     0     0 I scsi host0: ufshcd
+10-17 11:21:57.681     0     0 I         : Ethernet Channel Bonding Driver: v3.7.1 (April 27, 2011)
+10-17 11:21:57.682     0     0 I wireguard: WireGuard 1.0.20220627 loaded. See www.wireguard.com for information.
+10-17 11:21:57.682     0     0 I wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+10-17 11:21:57.682     0     0 I tun     : Universal TUN/TAP device driver, 1.6
+10-17 11:21:57.682     0     0 I sky2    : driver version 1.30
+10-17 11:21:57.682     0     0 I         : PPP generic driver version 2.4.2
+10-17 11:21:57.682     0     0 I         : PPP BSD Compression module registered
+10-17 11:21:57.682     0     0 I         : PPP Deflate Compression module registered
+10-17 11:21:57.682     0     0 I         : PPP MPPE Compression module registered
+10-17 11:21:57.682     0     0 I NET     : Registered protocol family 24
+10-17 11:21:57.682     0     0 I         : PPTP driver version 0.8.5
+10-17 11:21:57.682     0     0 I CLD80211: Initializing
+10-17 11:21:57.682     0     0 I usbcore : registered new interface driver r8152
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver lan78xx
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver asix
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver ax88179_178a
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver cdc_ether
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver net1080
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver cdc_subset
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver zaurus
+10-17 11:21:57.683     0     0 E usbnet_init: Error getting ipc_log_ctxt
+10-17 11:21:57.683     0     0 E usbnet_init: Error getting ipc_log_ctxt
+10-17 11:21:57.683     0     0 E usbnet_init: Error getting ipc_log_ctxt
+10-17 11:21:57.683     0     0 I usbcore : registered new interface driver cdc_ncm
+10-17 11:21:57.687     0     0 I msm_sharedmem: msm_sharedmem_probe: Device created for client 'rmtfs'
+10-17 11:21:57.688     0     0 I iommu   : Adding device a600000.ssusb to group 16
+10-17 11:21:57.689     0     0 I dwc3 a600000.dwc3: changing max_speed on rev 00000000
+10-17 11:21:57.690     0     0 E register_client_adhoc: find path.src 61 dest 512
+10-17 11:21:57.690     0     0 E register_client_adhoc: find path.src 61 dest 676
+10-17 11:21:57.690     0     0 E register_client_adhoc: find path.src 1 dest 583
+10-17 11:21:57.690     0     0 E register_client_adhoc: Client handle 39 usb0
+10-17 11:21:57.692     0     0 I ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+10-17 11:21:57.692     0     0 I ehci-pci: EHCI PCI platform driver
+10-17 11:21:57.692     0     0 I ehci-platform: EHCI generic platform driver
+10-17 11:21:57.692     0     0 I ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+10-17 11:21:57.692     0     0 I ohci-pci: OHCI PCI platform driver
+10-17 11:21:57.692     0     0 I ohci-platform: OHCI generic platform driver
+10-17 11:21:57.692     0     0 I usbcore : registered new interface driver usb-storage
+10-17 11:21:57.692     0     0 I usbcore : registered new interface driver usb_ehset_test
+10-17 11:21:57.692     0     0 I usbcore : registered new interface driver lvs
+10-17 11:21:57.692     0     0 E ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[1, 1], lane[1, 1], pwr[SLOWAUTO_MODE, SLOWAUTO_MODE], rate = 0
+10-17 11:21:57.694     0     0 E qpnp-pdphy c440000.qcom,spmi: qcom,pm8150b@2:qcom,usb-pdphy@1700: usbpd_create failed: -517
+10-17 11:21:57.694     0     0 I usbcore : registered new interface driver xpad
+10-17 11:21:57.694     0     0 E [TP_SPI]: Start register spi for tp
+10-17 11:21:57.694     0     0 E [TP_SPI]: Start probe
+10-17 11:21:57.694     0     0 E [TP_SPI]: init ts_xsfer device successful
+10-17 11:21:57.695     0     0 I input   : qti-haptics as /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-03/c440000.qcom,spmi:qcom,pm8150b@3:qcom,haptics@c000/input/input1
+10-17 11:21:57.695     0     0 I fpc1020 soc: fingerprint_fpc: found pin control fpc1020_reset_reset
+10-17 11:21:57.695     0     0 I fpc1020 soc: fingerprint_fpc: found pin control fpc1020_reset_active
+10-17 11:21:57.695     0     0 I fpc1020 soc: fingerprint_fpc: fpc1020_probe: ok
+10-17 11:21:57.695     0     0 I         : fpc1020_init OK
+10-17 11:21:57.695     0     0 I input   : uinput-goodix as /devices/virtual/input/input2
+10-17 11:21:57.695     0     0 I qcom,qpnp-rtc c440000.qcom,spmi: qcom,pm8150@0:qcom,pm8150_rtc: rtc core: registered qpnp_rtc as rtc0
+10-17 11:21:57.695     0     0 I         : i2c /dev entries driver
+10-17 11:21:57.696     0     0 I lirc_dev: IR Remote Control driver registered, major 499
+10-17 11:21:57.696     0     0 I         : IR NEC protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR RC5(x/sz) protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR RC6 protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR JVC protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR Sony protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR SANYO protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR Sharp protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR MCE Keyboard/mouse protocol handler initialized
+10-17 11:21:57.696     0     0 I         : IR LIRC bridge handler initialized
+10-17 11:21:57.696     0     0 I         : IR XMP protocol handler initialized
+10-17 11:21:57.696     0     0 I i2c_geni 890000.i2c: Bus frequency is set to 400000Hz.
+10-17 11:21:57.697     0     0 I i2c_geni 89c000.i2c: Bus frequency is set to 400000Hz.
+10-17 11:21:57.699     0     0 I i2c_geni a84000.i2c: Bus frequency is set to 400000Hz.
+10-17 11:21:57.699     0     0 E sm8150-pinctrl 3000000.pinctrl: pin GPIO_55 already requested by c80000.spi; cannot claim for c80000.i2c
+10-17 11:21:57.699     0     0 E sm8150-pinctrl 3000000.pinctrl: pin-55 (c80000.i2c) status -22
+10-17 11:21:57.699     0     0 E sm8150-pinctrl 3000000.pinctrl: could not request pin 55 (GPIO_55) from group gpio55  on device 3000000.pinctrl
+10-17 11:21:57.699     0     0 E i2c_geni c80000.i2c: Error applying setting, reverse things back
+10-17 11:21:57.699     0     0 W i2c_geni: probe of c80000.i2c failed with error -22
+10-17 11:21:57.699     0     0 I iommu   : Adding device 9800000.qcom,msm_npu to group 17
+10-17 11:21:57.699     0     0 I msm_npu : unable to get qfprom_physical resource
+10-17 11:21:57.700     0     0 W nq-nci 2-0028: ese GPIO <OPTIONAL> error getting from OF node
+10-17 11:21:57.700     0     0 E nq-nci 2-0028: nqx_probe: ese gpio not provided
+10-17 11:21:57.700     0     0 W genirq  : irq_chip msmgpio-dc did not update eff. affinity mask of irq 228
+10-17 11:21:57.700     0     0 E nq-nci 2-0028: nqx_probe: probing NFCC NQxxx exited successfully
+10-17 11:21:57.703     0     0 I iommu   : Adding device aa00000.qcom,vidc:non_secure_cb to group 18
+10-17 11:21:57.703     0     0 I iommu   : Adding device aa00000.qcom,vidc:secure_non_pixel_cb to group 19
+10-17 11:21:57.705     0     0 I iommu   : Adding device aa00000.qcom,vidc:secure_bitstream_cb to group 20
+10-17 11:21:57.707     0     0 I iommu   : Adding device aa00000.qcom,vidc:secure_pixel_cb to group 21
+10-17 11:21:57.708     0     0 I platform aa00000.qcom,vidc: qcom,msm-vidc,mem_cdsp: assigned reserved memory node cdsp_region
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_ife to group 22
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_jpeg to group 23
+10-17 11:21:57.709     0     0 I platform soc: qcom,cam_smmu:msm_cam_icp_fw: assigned reserved memory node camera_region@8b700000
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_icp to group 24
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_cpas_cdm to group 25
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_fd to group 26
+10-17 11:21:57.709     0     0 I iommu   : Adding device soc:qcom,cam_smmu:msm_cam_smmu_lrme to group 27
+10-17 11:21:57.710     0     0 E register_client_adhoc: find path.src 1 dest 589
+10-17 11:21:57.710     0     0 E register_client_adhoc: Client handle 39 cam_ahb
+10-17 11:21:57.710     0     0 E register_client_adhoc: find path.src 136 dest 512
+10-17 11:21:57.710     0     0 E register_client_adhoc: Client handle 40 cam_hf_1_mnoc
+10-17 11:21:57.711     0     0 E register_client_adhoc: find path.src 146 dest 778
+10-17 11:21:57.711     0     0 E register_client_adhoc: Client handle 41 cam_hf_1_camnoc
+10-17 11:21:57.711     0     0 E register_client_adhoc: find path.src 145 dest 512
+10-17 11:21:57.711     0     0 E register_client_adhoc: Client handle 42 cam_hf_2_mnoc
+10-17 11:21:57.711     0     0 E register_client_adhoc: find path.src 147 dest 778
+10-17 11:21:57.711     0     0 E register_client_adhoc: Client handle 43 cam_hf_2_camnoc
+10-17 11:21:57.711     0     0 E register_client_adhoc: find path.src 137 dest 512
+10-17 11:21:57.711     0     0 E register_client_adhoc: Client handle 44 cam_sf_1_mnoc
+10-17 11:21:57.711     0     0 E register_client_adhoc: find path.src 148 dest 778
+10-17 11:21:57.711     0     0 E register_client_adhoc: Client handle 45 cam_sf_1_camnoc
+10-17 11:21:57.736     0     0 I usbcore : registered new interface driver uvcvideo
+10-17 11:21:57.736     0     0 I         : USB Video Class driver (1.1.1)
+10-17 11:21:57.737     0     0 I FG      : fg_clear_dma_errors_if_any: dma_sts: 0
+10-17 11:21:57.740     0     0 I FG      : fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_low 367
+10-17 11:21:57.740     0     0 I FG      : fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_med 62
+10-17 11:21:57.740     0     0 I FG      : fg_gen4_set_ki_coeff_dischg: Wrote ki_coeff_hi 0
+10-17 11:21:57.740     0     0 I FG_DELTA_ESR_IRQ: current vote is now 1 voted by fg_delta_esr_irq,0, previous voted 0
+10-17 11:21:57.740     0     0 I         : esr_charging_timer set to 0/7
+10-17 11:21:57.741     0     0 I         : esr_discharging_timer set to 0/7
+10-17 11:21:57.742     0     0 I FG      : fg_gen4_esr_fast_calib_config: Enabling ESR fast calibration
+10-17 11:21:57.742     0     0 W         : (NULL device *): hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
+10-17 11:21:57.742     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.742     0     0 E FG      : battery_authentic_work: battery authentic work begin to restart.
+10-17 11:21:57.745     0     0 I FG_DELTA_BSOC_IRQ: current vote is now 0 voted by fg_delta_bsoc_irq,0, previous voted 0
+10-17 11:21:57.745     0     0 I FG_MEM_ATTN_IRQ: current vote is now 0 voted by fg_mem_attn_irq,0, previous voted 0
+10-17 11:21:57.745     0     0 I FG      : fg_gen4_mem_attn_irq_en_cb: disabled mem_attn irq
+10-17 11:21:57.745     0     0 E         : debugfs is not enabled in the kernel
+10-17 11:21:57.746     0     0 I FG      : fg_gen4_probe: battery SOC:78 voltage: 4072499uV temp: 360 id: 99500 ohms
+10-17 11:21:57.747     0     0 E FG      : fg_gen4_get_batt_profile: is_batt_vendor_nvt is 1
+10-17 11:21:57.747     0     0 I of_batterydata_get_best_profile: J20S_nvt_5160mah found
+10-17 11:21:57.747     0     0 I FG      : is_profile_load_required: Battery profile integrity bit is set
+10-17 11:21:57.747     0     0 I FG      : is_profile_load_required: Battery profile is same, not loading it
+10-17 11:21:57.747     0     0 I FG      : is_sdam_cookie_set: cookie: a5
+10-17 11:21:57.748     0     0 I FG      : soc_work_fn: adjust_soc: s 50 r 185302 i 220 v 4072 t 360 cc 1 m 0xc7
+10-17 11:21:57.749     0     0 I FG      : fg_gen4_bp_params_config: Rslow_low: 0
+10-17 11:21:57.749     0     0 I QNOVO_CHG_READY: current vote is now 0 voted by USB_READY_VOTER,0, previous voted 0
+10-17 11:21:57.749     0     0 I QNOVO_NOT_OK: current vote is now 1 voted by CHG_READY_VOTER,0, previous voted 0
+10-17 11:21:57.749     0     0 I QNOVO_DISABLE: current vote is now 1 voted by ok_to_qnovo_voter,0, previous voted 0
+10-17 11:21:57.749     0     0 I QNOVO_PT_DIS: current vote is now 1 voted by QNOVO_OVERALL_VOTER,0, previous voted 0
+10-17 11:21:57.749     0     0 I FG      : profile_load_work: profile loaded successfully
+10-17 11:21:57.749     0     0 I FG      : status_change_work: Charger not available?!
+10-17 11:21:57.749     0     0 I FG      : status_change_work: charge_status:-22 charge_type:0 charge_done:0
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 I         : use default ffc_low_tbat
+10-17 11:21:57.750     0     0 I         : use default ffc_high_tbat
+10-17 11:21:57.750     0     0 E         : Couldn't parse device tree rc=-517
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_init: onewire gpio init entry.
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: onewire probe entry
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen1
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen2
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen4
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen5
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen6
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen7
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: onewire_gpio_level_addr is 3515004; onewire_gpio_cfg_addr is 3515000
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: onewire_data->gpio_cfg66_reg is 9ab5000; onewire_data->gpio_in_out_reg is 9aad004
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen8
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen9
+10-17 11:21:57.750     0     0 E [Onewire] onewire_gpio_probe: lvchen10
+10-17 11:21:57.750     0     0 E [ds28e16] ds28e16_init: ds28e16_init entry.
+10-17 11:21:57.750     0     0 E FG      : fg_psy_get_property: max_verify_psy is NULL
+10-17 11:21:57.750     0     0 E [ds28e16] ds28e16_probe: ds28e16_probe entry.
+10-17 11:21:57.750     0     0 E [ds28e16] ds28e16_probe: platform_device is soc:maxim_ds28e16
+10-17 11:21:57.750     0     0 E [ds28e16] verify_psy_register: batt_verify power supply register successfully
+10-17 11:21:57.750     0     0 E [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+10-17 11:21:57.750     0     0 E [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+10-17 11:21:57.750     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:57.856     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+10-17 11:21:57.856     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: computeReadPageAuthen:
+10-17 11:21:57.856     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 23 a5 e1 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+10-17 11:21:57.856     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:57.910     0     0 E ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[1, 1], lane[1, 1], pwr[SLOWAUTO_MODE, SLOWAUTO_MODE], rate = 0
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac read_buf:
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: aa 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: hmac:
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_computeReadPageAuthentication: 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: 01 01 00 01
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: Seeds:
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: S_Secret:
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: 0c 99 2b d3 95 db a0 b4 ef 07 b3 d8 75 f3 c7 ae da c4 41 2f 48 93 b5 d9 e1 e5 4b 20 9b f3 77 39
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: Challenge:
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: MAC_Read_Value:
+10-17 11:21:57.966     0     0 E [ds28e16] AuthenticateDS28E16: 24 cd 2f aa b6 8b c8 42 5f f0 ea c7 2a 20 25 ec d8 9e 78 6d 65 34 71 6d 46 63 9e ae c2 ea 5d eb
+10-17 11:21:57.966     0     0 E [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+10-17 11:21:57.966     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:57.986     0     0 E ufshcd-qcom 1d84000.ufshc: ufshcd_print_pwr_info:[RX, TX]: gear=[4, 4], lane[2, 2], pwr[FAST MODE, FAST MODE], rate = 1
+10-17 11:21:57.987     0     0 I scsi 0  : 0:0:49488: Well-known LUN    SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.987     0     0 I scsi 0  : 0:0:49456: Well-known LUN    SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.988     0     0 I scsi 0  : 0:0:49476: Well-known LUN    SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.992     0     0 I scsi 0  : 0:0:0: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.992     0     0 I scsi 0  : 0:0:1: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.993     0     0 I scsi 0  : 0:0:2: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.993     0     0 I scsi 0  : 0:0:3: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.993     0     0 I scsi 0  : 0:0:4: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.994     0     0 I scsi 0  : 0:0:5: Direct-Access     SAMSUNG  KLUDG4UHDC-B0E1  0200 PQ: 0 ANSI: 6
+10-17 11:21:57.995     0     0 I sd 0    : 0:0:0: [sda] Write Protect is off
+10-17 11:21:57.995     0     0 D sd 0    : 0:0:0: [sda] Mode Sense: 00 32 00 10
+10-17 11:21:57.995     0     0 I sd 0    : 0:0:0: [sda] Optimal transfer size 524288 bytes
+10-17 11:21:57.995     0     0 I sd 0    : 0:0:1: [sdb] Write Protect is off
+10-17 11:21:57.995     0     0 D sd 0    : 0:0:1: [sdb] Mode Sense: 00 32 00 10
+10-17 11:21:57.995     0     0 I sd 0    : 0:0:1: [sdb] Optimal transfer size 524288 bytes
+10-17 11:21:57.999     0     0 I sdb     : sdb1 sdb2
+10-17 11:21:57.999     0     0 I sd 0    : 0:0:2: [sdc] Write Protect is off
+10-17 11:21:57.999     0     0 D sd 0    : 0:0:2: [sdc] Mode Sense: 00 32 00 10
+10-17 11:21:57.999     0     0 I sda     : sda1 sda2 sda3 sda4 sda5 sda6 sda7 sda8 sda9 sda10 sda11 sda12 sda13 sda14 sda15 sda16 sda17 sda18 sda19 sda20 sda21 sda22 sda23 sda24 sda25 sda26 sda27 sda28 sda29 sda30 sda31 sda32
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:2: [sdc] Optimal transfer size 524288 bytes
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:4: [sde] Write Protect is off
+10-17 11:21:58.000     0     0 D sd 0    : 0:0:4: [sde] Mode Sense: 00 32 00 10
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:3: [sdd] Write Protect is off
+10-17 11:21:58.000     0     0 D sd 0    : 0:0:3: [sdd] Mode Sense: 00 32 00 10
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:5: [sdf] Write Protect is off
+10-17 11:21:58.000     0     0 D sd 0    : 0:0:5: [sdf] Mode Sense: 00 32 00 10
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:4: [sde] Optimal transfer size 524288 bytes
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:3: [sdd] Optimal transfer size 524288 bytes
+10-17 11:21:58.000     0     0 I sd 0    : 0:0:5: [sdf] Optimal transfer size 524288 bytes
+10-17 11:21:58.002     0     0 I sdc     : sdc1 sdc2
+10-17 11:21:58.003     0     0 I sdd     : sdd1 sdd2 sdd3 sdd4 sdd5
+10-17 11:21:58.004     0     0 I sdf     : sdf1 sdf2 sdf3 sdf4 sdf5 sdf6 sdf7 sdf8
+10-17 11:21:58.004     0     0 I sde     : sde1 sde2 sde3 sde4 sde5 sde6 sde7 sde8 sde9 sde10 sde11 sde12 sde13 sde14 sde15 sde16 sde17 sde18 sde19 sde20 sde21 sde22 sde23 sde24 sde25 sde26 sde27 sde28 sde29 sde30 sde31 sde32 sde33 sde34 sde35 sde36 sde37 sde38 sde39 sde40 sde41 sde42 sde43 sde44 sde45 sde46 sde47 sde48 sde49 sde50 sde51 sde52
+10-17 11:21:58.021     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: page number is 1
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: page data:
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: flag_mi_page0_data is 0
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: mi_page0_data data:
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: flag_mi_page1_data is 1
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: mi_page1_data data:
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: %02x ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+10-17 11:21:58.021     0     0 E [ds28e16] ds28el16_get_page_data_retry: flag_mi_counter is 0
+10-17 11:21:58.021     0     0 E [ds28e16] AuthenticateDS28E16: host data:
+10-17 11:21:58.021     0     0 E [ds28e16] AuthenticateDS28E16: ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00
+10-17 11:21:58.021     0     0 E [ds28e16] AuthenticateDS28E16: host mac:
+10-17 11:21:58.021     0     0 E [ds28e16] AuthenticateDS28E16: e7 65 7c 74 d0 84 ca 75 d8 a5 8c d2 0a a1 01 26 0d 8d 6a d1 1f 7f b7 f2 a6 13 61 08 b8 63 97 cc
+10-17 11:21:58.021     0     0 E [ds28e16] AuthenticateDS28E16: hmac is not match. result=ERROR_UNMATCH_MAC
+10-17 11:21:58.021     0     0 E [ds28e16] DS28E16_cmd_computeS_Secret: computeS_Secret:
+10-17 11:21:58.021     0     0 E [ds28e16] DS28E16_cmd_computeS_Secret: 23 3c e4 08 aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa aa
+10-17 11:21:58.021     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:58.027     0     0 I [bq2597x-STANDALONE]: bq2597x_get_work_mode:work mode:Standalone
+10-17 11:21:58.028     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:enable bat ovp successfullly
+10-17 11:21:58.028     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bat ocp successfullly
+10-17 11:21:58.029     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bat ovp alarm successfullly
+10-17 11:21:58.029     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bat ocp alarm successfullly
+10-17 11:21:58.029     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bat ocp alarm successfullly
+10-17 11:21:58.030     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:enable bus ovp alarm successfullly
+10-17 11:21:58.030     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:enable bus ocp successfullly
+10-17 11:21:58.030     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:enable bus ocp alarm successfullly
+10-17 11:21:58.030     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bat therm successfullly
+10-17 11:21:58.031     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable bus therm successfullly
+10-17 11:21:58.031     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:disable die therm successfullly
+10-17 11:21:58.031     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bat ovp th 4550 successfully
+10-17 11:21:58.032     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bat ovp alarm threshold 4525 successfully
+10-17 11:21:58.032     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bat ocp threshold 0 successfully
+10-17 11:21:58.032     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bat ocp alarm threshold 0 successfully
+10-17 11:21:58.033     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bus ovp threshold 12000 successfully
+10-17 11:21:58.033     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bus ovp alarm threshold 11000 successfully
+10-17 11:21:58.033     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bus ocp threshold 3750 successfully
+10-17 11:21:58.034     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bus ocp alarm th 3500 successfully
+10-17 11:21:58.034     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bat ucp threshold 0 successfully
+10-17 11:21:58.034     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set die therm threshold 21 successfully
+10-17 11:21:58.034     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set bus therm threshold 21 successfully
+10-17 11:21:58.034     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set die therm threshold 145 successfully
+10-17 11:21:58.035     0     0 I [bq2597x-STANDALONE]: bq2597x_init_protection:set ac ovp threshold 14 successfully
+10-17 11:21:58.040     0     0 E [ds28e16] ds28el16_Read_RomID_retry: read rom id communication start 0...
+10-17 11:21:58.040     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 00,00,00,00,00,00,00,00
+10-17 11:21:58.040     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 00,00,00,00,00,00,00,00
+10-17 11:21:58.040     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:58.041     0     0 I [bq2597x-STANDALONE]: bq2597x_psy_register:bq2597x-standalone power supply register successfully
+10-17 11:21:58.041     0     0 I [bq2597x-STANDALONE]: bq2597x_charger_interrupt:INT OCCURED
+10-17 11:21:58.041     0     0 I [bq2597x-STANDALONE]: bq2597x_check_alarm_status:INT_FLAG =0x06
+10-17 11:21:58.042     0     0 I [bq2597x-STANDALONE]: bq2597x_check_alarm_status:INT_STAT = 0X06
+10-17 11:21:58.043     0     0 I [bq2597x-STANDALONE]: bq2597x_charger_info:charger info: vbat(4093), vbus(0), ibus(0)
+10-17 11:21:58.043     0     0 I [bq2597x-STANDALONE]: bq2597x_charger_probe:bq2597x probe successfully, Part Num:6
+10-17 11:21:58.043     0     0 I         : !
+10-17 11:21:58.043     0     0 E i2c_geni 890000.i2c: i2c error :-107
+10-17 11:21:58.043     0     0 E ln8000_charger 0-0051: fail to detect ln8000 on i2c_bus(addr=0x51)
+10-17 11:21:58.050     0     0 I [bq2597x-STANDALONE]: bq2597x_get_work_mode:work mode:Standalone
+10-17 11:21:58.050     0     0 I device-mapper: uevent: version 1.0.3
+10-17 11:21:58.050     0     0 I device-mapper: ioctl: 4.37.0-ioctl (2017-09-20) initialised: dm-devel@redhat.com
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-vl: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-vm: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-5c: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-5a: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-vh: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-io: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-vdd-xtal: is not provided in device tree
+10-17 11:21:58.050     0     0 I bt_dt_parse_vreg_info: qca,bt-chip-pwd: is not provided in device tree
+10-17 11:21:58.050     0     0 E bt_power_populate_dt_pinfo: bt-reset-gpio not provided in device tree
+10-17 11:21:58.050     0     0 I bt_power_populate_dt_pinfo: bt-3P3-gpio not provided in devicetree
+10-17 11:21:58.050     0     0 I bt_power_populate_dt_pinfo: bt-1P3-gpio not provided in devicetree
+10-17 11:21:58.050     0     0 E bt_dt_parse_clk_info: clocks is not provided in device tree
+10-17 11:21:58.050     0     0 E bt_power_populate_dt_pinfo: clock not provided in device tree
+10-17 11:21:58.051     0     0 I sdhci   : Secure Digital Host Controller Interface driver
+10-17 11:21:58.051     0     0 I sdhci   : Copyright(c) Pierre Ossman
+10-17 11:21:58.051     0     0 I sdhci-pltfm: SDHCI platform and OF driver helper
+10-17 11:21:58.051     0     0 I hidraw  : raw HID events driver (C) Jiri Kosina
+10-17 11:21:58.052     0     0 I sdhci_msm 8804000.sdhci: Failed to get dll hsr settings from dt
+10-17 11:21:58.052     0     0 E register_client_adhoc: find path.src 81 dest 512
+10-17 11:21:58.052     0     0 I usbcore : registered new interface driver usbhid
+10-17 11:21:58.052     0     0 I usbhid  : USB HID core driver
+10-17 11:21:58.052     0     0 I ashmem  : initialized
+10-17 11:21:58.052     0     0 I         : wlan_hdd_state wlan major(491) initialized
+10-17 11:21:58.052     0     0 E register_client_adhoc: find path.src 1 dest 608
+10-17 11:21:58.052     0     0 E seemp   : seemp_logk_init: SCM call failed with ret val = 0 -3 0
+10-17 11:21:58.052     0     0 E register_client_adhoc: Client handle 46 sdhc2
+10-17 11:21:58.054     0     0 I [bq2597x-STANDALONE]: bq2597x_get_work_mode:work mode:Standalone
+10-17 11:21:58.064     0     0 I mmc0    : SDHCI controller on 8804000.sdhci [8804000.sdhci] using 64-bit ADMA in legacy mode
+10-17 11:21:58.092     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow success!
+10-17 11:21:58.092     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 02,00,08,03,02,00,00,00
+10-17 11:21:58.092     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 02,00,08,03,02,00,00,00
+10-17 11:21:58.092     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus11
+10-17 11:21:58.092     0     0 E [ds28e16] Read_RomID: Ready to write 0x33 to maxim IC!
+10-17 11:21:58.093     0     0 E [ds28e16] Read_RomID: RomID = 9f,21,b3,5c,11,f0,04,7d
+10-17 11:21:58.093     0     0 E [ds28e16] Read_RomID: crc_low_first = 7d
+10-17 11:21:58.093     0     0 E [ds28e16] ds28el16_get_page_status_retry: read page status communication start... 0
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--data = 10,3b,3e,08,80,ff,ff,ff
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen--mi_status = 02,00,08,03,02,00,00,00
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_cmd_readStatus: lvchen---DS28E16_cmd_readStatus00
+10-17 11:21:58.093     0     0 E [ds28e16] ds28el16_get_page_data_retry: read page data communication start... 0
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_cmd_readMemory: DS28E16_cmd_readMemory write_buf:
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_cmd_readMemory: 02 44 01
+10-17 11:21:58.093     0     0 E [ds28e16] DS28E16_standard_cmd_flow: DS28E16_standard_cmd_flow start
+10-17 11:21:58.097     0     0 I bimc-bwmon 90b6400.qcom,cpu-cpu-llcc-bwmon: BW HWmon governor registered.
+10-17 11:21:58.097     0     0 I bimc-bwmon 90cd000.qcom,cpu-llcc-ddr-bwmon: BW HWmon governor registered.
+10-17 11:21:58.097     0     0 I bimc-bwmon 9960300.qcom,npu-npu-ddr-bwmon: BW HWmon governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu0-cpu-l3-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu4-cpu-l3-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu7-cpu-l3-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu0-cpu-llcc-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu4-cpu-llcc-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu0-llcc-ddr-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu4-llcc-ddr-latmon: Memory Latency governor registered.
+10-17 11:21:58.097     0     0 I arm-memlat-mon soc: qcom,cpu4-computemon: Compute governor registered.
+10-17 11:21:58.097     0     0 E register_client_adhoc: find path.src 1 dest 770
+10-17 11:21:58.098     0     0 E register_client_adhoc: Client handle 47 soc:qcom,cpu-cpu-llcc-bw
+10-17 11:21:58.098     0     0 E register_client_adhoc: find path.src 129 dest 512
+10-17 11:21:58.098     0     0 E register_client_adhoc: Client handle 48 soc:qcom,cpu-llcc-ddr-bw
+10-17 11:21:58.099     0     0 E register_client_adhoc: find path.src 154 dest 512
+10-17 11:21:58.099     0     0 E register_client_adhoc: Client handle 49 soc:qcom,npu-npu-ddr-bw
+10-17 11:21:58.099     0     0 E register_client_adhoc: find path.src 1 dest 770
+10-17 11:21:58.099     0     0 E register_client_adhoc: Client handle 51 soc:qcom,cpu0-cpu-llcc-lat
+10-17 11:21:58.099     0     0 E register_client_adhoc: find path.src 1 dest 770
+10-17 11:21:58.099     0     0 E register_client_adhoc: Client handle 50 soc:qcom,cpu4-cpu-llcc-lat
+10-17 11:21:58.099     0     0 E register_client_adhoc: find path.src 129 dest 512
+10-17 11:21:58.099     0     0 E register_client_adhoc: Client handle 52 soc:qcom,cpu0-llcc-ddr-lat
+10-17 11:21:58.099     0     0 

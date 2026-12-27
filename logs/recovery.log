@@ -1,0 +1,767 @@
+Starting AERA Recovery R1.0 [default, core: R1.0] (built on Sun Dec 27 07:23:31 2026 for vayu [dev_ver: 2026-11-15 (1cabc50) (branch: broken repo)]; pid 650)
+I:TW_ENABLE_NETWORK := true
+RECOVERY_SDCARD_ON_DATA := true
+TW_NO_USB_STORAGE := true
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+TW_INCLUDE_CRYPTO := true
+I:TW_BRIGHTNESS_PATH := /sys/class/backlight/panel0-backlight/brightness
+I:Found brightness file at '/sys/class/backlight/panel0-backlight/brightness'
+I:TWFunc::Set_Brightness: Setting brightness control to 1640
+I:TW_EXCLUDE_ENCRYPTED_BACKUPS := true
+I:LANG: en
+I:TW_EXCLUDE_NANO := true
+boot command: bootonce-bootloader
+I:Startup Commands: 
+=> Linking mtab
+=> Processing /etc/recovery.fstab
+I:Reading /etc/twrp.flags
+I:Reading /etc/recovery.fstab
+I:Processing '/system'
+I:Created '/system_root' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Unhandled flag: 'avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey'
+I:Trying to prepare system from super partition
+I:Symlinking /dev/block/dm-0 => /dev/block/bootdevice/by-name/system 
+I:Symlinking /dev/block/dm-0 => /dev/block/by-name/system 
+I:Found an additional entry for '/system'
+I:Processing '/system'
+I:Processing '/system_ext'
+I:Created '/system_ext' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare system_ext from super partition
+I:Symlinking /dev/block/dm-4 => /dev/block/bootdevice/by-name/system_ext 
+I:Symlinking /dev/block/dm-4 => /dev/block/by-name/system_ext 
+I:Found an additional entry for '/system_ext'
+I:Processing '/system_ext'
+I:Processing '/product'
+I:Created '/product' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare product from super partition
+I:Symlinking /dev/block/dm-2 => /dev/block/bootdevice/by-name/product 
+I:Symlinking /dev/block/dm-2 => /dev/block/by-name/product 
+I:Found an additional entry for '/product'
+I:Processing '/product'
+I:Processing '/vendor'
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare vendor from super partition
+I:Symlinking /dev/block/dm-1 => /dev/block/bootdevice/by-name/vendor 
+I:Symlinking /dev/block/dm-1 => /dev/block/by-name/vendor 
+I:Found an additional entry for '/vendor'
+I:Processing '/vendor'
+I:Processing '/odm'
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare odm from super partition
+I:Symlinking /dev/block/dm-3 => /dev/block/bootdevice/by-name/odm 
+I:Symlinking /dev/block/dm-3 => /dev/block/by-name/odm 
+I:Found an additional entry for '/odm'
+I:Processing '/odm'
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/data'
+I:Unhandled flag: 'latemount'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'checkpoint=fs'
+I:Processing '/misc'
+I:Processing remaining twrp.flags
+I:Processing '/bluetooth'
+I:Processing '/boot'
+I:Processing '/cache'
+I:Created '/cache' folder.
+I:Processing '/cust'
+I:Processing '/dsp'
+I:Processing '/dtbo'
+I:Processing '/efs1'
+I:Processing '/efs2'
+I:Processing '/efsc'
+I:Processing '/efsg'
+I:Processing '/firmware'
+I:Processing '/metadata_image'
+I:Processing '/modem'
+I:Processing '/persist'
+I:PassBak: Found backup
+I:TWFunc::Fixup_Time: Pre-fix date and time: 2026-12-27--07-23-31
+I:TWFunc::Fixup_Time: Setting time offset from file /sys/class/rtc/rtc0/since_epoch
+I:TWFunc::Fixup_Time: will attempt to use the ats files now.
+I:TWFunc::Fixup_Time: Setting time offset from file /persist/time/ats_2, offset 1773374003141
+I:TWFunc::Fixup_Time: Date and time corrected: 2026-12-27--08-15-22
+I:Processing '/persist_image'
+I:Processing '/recovery'
+I:Processing '/sdcard1'
+I:Created '/sdcard1' folder.
+I:Processing '/storage'
+I:Processing '/usb_otg'
+I:Created '/usb_otg' folder.
+I:Setting 'ro.crypto.dm_default_key.options_format.version' to '2' from /vendor/build.prop
+I:Setting 'ro.crypto.volume.metadata.method' to 'dm-default-key' from /vendor/build.prop
+I:GetFstabPath: /odm/etc/fstab.default
+I:GetFstabPath: /vendor/etc/fstab.default
+I:GetFstabPath: /system/etc/fstab.default
+I:GetFstabPath: /first_stage_ramdisk/system/etc/fstab.default
+I:GetFstabPath: /fstab.default
+I:GetFstabPath: /first_stage_ramdisk/fstab.default
+I:GetFstabPath: /odm/etc/fstab.qcom
+I:GetFstabPath: /vendor/etc/fstab.qcom
+I:Fstab: /vendor/etc/fstab.qcom
+I:Reading /etc/additional.fstab
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/data'
+I:Unhandled flag: 'latemount'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'checkpoint=fs'
+I:Done processing fstab files
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Separate manifest doesn't exist for 'android.hardware.keymaster'
+I:/vendor/etc/vintf/manifest_msmnile.xml not found. Using default path for manifest.xml
+I:Looking for 'android.hardware.keymaster' service in manifest
+I:Found fqname in manifest: @4.1::IKeymasterDevice/default
+I:Keymaster_Ver::Using keymaster version '4.x' for decryption
+Starting the UI...
+display mode: 1080x2400 @ 120 Hz (1080x2400x120x141688)
+setting DRM_FORMAT_XRGB8888 and GGL_PIXEL_FORMAT_BGRA_8888
+setting DRM_FORMAT_XRGB8888 and GGL_PIXEL_FORMAT_BGRA_8888
+number of lms in topology 1
+Atomic Commit succeedUsing drm graphics.
+I:TWFunc::Set_Brightness: Setting brightness control to 1640
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+I:TWFunc::Set_Brightness: Setting brightness control to 1640
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+I:Setting up '/data' as data/media emulated storage.
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+I:Apex is disabled in this build
+I:Backup folder set to '/data/media/AERA/BACKUPS/7037f63d'
+I:Settings storage is '/data/media'
+I:TWFunc::Set_Brightness: Setting brightness control to 1228
+I:AERA: applied device default preferences.
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+matches was 1 on <</>>
+I:Can't probe device /dev/block/sda32
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda32', current file system: 'f2fs'
+Using additional fstab for decryption /etc/additional.fstab 
+I:prepdecrypt::File Based Encryption (FBE) is present.
+I:prepdecrypt::SETPATCH=false
+I:prepdecrypt::crypto.ready=1
+I:prepdecrypt::Script complete. Device ready for decryption.
+I:Successfully decrypted metadata encrypted data partition with new block device: '/dev/block/mapper/userdata'
+matches was 1 on <</>>
+matches was 1 on <</>>
+I:File Based Encryption is present
+Attempting to initialize DE keys
+SELinux: Loaded file context from:
+		/plat_file_contexts
+		/system_ext_file_contexts
+		/product_file_contexts
+		/vendor_file_contexts
+		/odm_file_contexts
+Handle is 'c3378b143c15bf58'
+password type: PIN
+I:Android 12+: '/data/system/users/0.xml' has been converted into plain text xml (for user 0).
+Handle is 'c3378b143c15bf58'
+password type: PIN
+I:User 0 is not decrypted.
+matches was 1 on <</>>
+I:Added virtual NAS storage at /mnt/nas
+Updating partition details...
+I:Can't probe device /data/media/0
+matches was 1 on <</>>
+matches was 1 on <</>>
+matches was 1 on <</>>
+matches was 1 on <</>>
+I:Data backup size is 23536MB, free: 60729MB.
+...done
+matches was 1 on <</>>
+/super | /dev/block/by-name/super | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (system system_ext product vendor)
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:Unmounting main partitions...
+ro.boot.dp=0x0
+ro.boot.hwc=GLOBAL
+ro.boot.cpuid=0xa7c6e46f
+ro.boot.memcg=1
+ro.boot.ufsid=0x1CE
+ro.boot.vbmeta.avb_version=1.0
+ro.boot.console=ttyMSM0
+ro.boot.dtb_idx=0
+ro.boot.hwlevel=MP
+ro.boot.ramdump=disable
+ro.boot.selinux=permissive
+ro.boot.baseband=msm
+ro.boot.dtbo_idx=0
+ro.boot.hardware=qcom
+ro.boot.hardware.cpu.pagesize=4096
+ro.boot.hwversion=6.19.0
+ro.boot.keymaster=1
+ro.boot.bootdevice=1d84000.ufshc
+ro.boot.secureboot=1
+ro.boot.avb_version=1.0
+ro.boot.boot_devices=soc/1d84000.ufshc
+ro.boot.usbcontroller=a600000.dwc3
+ro.boot.profile_vendor_id=0B
+ro.boot.verifiedbootstate=orange
+ro.baseband=msm
+ro.bootmode=unknown
+ro.hardware=qcom
+ro.revision=0
+ro.bootloader=unknown
+ro.boottime.adbd=6227990983
+ro.boottime.init=5597738941
+ro.boottime.init.selinux=38513702
+ro.boottime.init.first_stage=40449535
+ro.boottime.init.cold_boot_wait=142
+ro.boottime.logd=5849837143
+ro.boottime.vendor.per_mgr=6732998531
+ro.boottime.vendor.qrtr-ns=6296339167
+ro.boottime.vendor.pd_mapper=6367703860
+ro.boottime.vendor.per_proxy=6904499069
+ro.boottime.vendor.cnss-daemon=7027101269
+ro.boottime.vendor.rmt_storage=6488104809
+ro.boottime.vendor.tftp_server=6608757581
+ro.boottime.vendor.qcom-wifi-sh=6222210409
+ro.boottime.charger=6204038324
+ro.boottime.ueventd=5702419316
+ro.boottime.qseecomd=7743630298
+ro.boottime.recovery=6207094783
+ro.boottime.keystore2=5858222144
+ro.boottime.prepdecrypt=6629683990
+ro.boottime.aera-gralloc=6198932282
+ro.boottime.health-hal-2-1=6211089106
+ro.boottime.servicemanager=5854703029
+ro.boottime.unified-script=6214635044
+ro.boottime.hwservicemanager=5853082299
+ro.boottime.keymaster-4-1-qti=7784498636
+ro.boottime.vndservicemanager=5856357508
+ro.boottime.gatekeeper-1-0-qti=7788030355
+ro.boottime.aera-audio-bootstrap=6218096346
+ro.boottime.init.fsck.data=171
+ro.boottime.init.mount.data=69
+ro.bootimage.build.date.utc=1798356211
+ro.odm.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.odm.build.date.utc=1798351491
+ro.odm.build.version.incremental=eng.runner
+ro.odm.build.fingerprint=POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys
+ro.product.odm.name=aera_vayu
+ro.product.odm.brand=POCO
+ro.product.odm.model=M2102J20SG
+ro.product.odm.device=vayu
+ro.product.odm.manufacturer=Xiaomi
+ro.adb.secure=0
+ro.build.id=BP2A.250605.031.A2
+ro.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.build.date.utc=1798356211
+ro.build.host=runnervmdxvd2
+ro.build.tags=test-keys
+ro.build.type=eng
+ro.build.user=runner
+ro.build.flavor=aera_vayu-eng
+ro.build.display.id=aera_vayu-eng 99.87.36 BP2A.250605.031.A2 eng.runner test-keys
+ro.build.product=vayu
+ro.build.version.sdk=36
+ro.build.version.base_os=
+ro.build.version.release=99.87.36
+ro.build.version.codename=REL
+ro.build.version.incremental=eng.runner
+ro.build.version.preview_sdk=0
+ro.build.version.all_codenames=REL
+ro.build.version.security_patch=2127-12-31
+ro.build.version.release_or_codename=99.87.36
+ro.build.version.preview_sdk_fingerprint=REL
+ro.build.version.min_supported_target_sdk=28
+ro.build.description=aera_vayu-eng 99.87.36 BP2A.250605.031.A2 eng.runner test-keys
+ro.build.characteristics=default
+ro.build.backported_fixes.alias_bitset.long_list=18
+ro.force.debuggable=0
+ro.llndk.api_level=202504
+ro.system.build.id=BP2A.250605.031.A2
+ro.system.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.system.build.date.utc=1798351491
+ro.system.build.tags=test-keys
+ro.system.build.type=eng
+ro.system.build.version.sdk=36
+ro.system.build.version.release=99.87.36
+ro.system.build.version.incremental=eng.runner
+ro.system.build.version.release_or_codename=99.87.36
+ro.system.build.fingerprint=POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys
+ro.treble.enabled=true
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.pagesize.max=4096
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.product.name=vayu
+ro.product.brand=POCO
+ro.product.build.id=BP2A.250605.031.A2
+ro.product.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.product.build.date.utc=1798351491
+ro.product.build.tags=test-keys
+ro.product.build.type=eng
+ro.product.build.version.sdk=36
+ro.product.build.version.release=99.87.36
+ro.product.build.version.incremental=eng.runner
+ro.product.build.version.release_or_codename=99.87.36
+ro.product.build.fingerprint=POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys
+ro.product.model=Poco X3 Pro NFC (M2102J20SG)
+ro.product.device=vayu
+ro.product.system.name=aera_vayu
+ro.product.system.brand=POCO
+ro.product.system.model=M2102J20SG
+ro.product.system.device=vayu
+ro.product.system.manufacturer=Xiaomi
+ro.product.product.name=aera_vayu
+ro.product.product.brand=POCO
+ro.product.product.model=M2102J20SG
+ro.product.product.device=vayu
+ro.product.product.manufacturer=Xiaomi
+ro.product.system_ext.name=aera_vayu
+ro.product.system_ext.brand=POCO
+ro.product.system_ext.model=M2102J20SG
+ro.product.system_ext.device=vayu
+ro.product.system_ext.manufacturer=Xiaomi
+ro.product.manufacturer=Xiaomi
+ro.system_ext.build.id=BP2A.250605.031.A2
+ro.system_ext.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.system_ext.build.date.utc=1798351491
+ro.system_ext.build.tags=test-keys
+ro.system_ext.build.type=eng
+ro.system_ext.build.version.sdk=36
+ro.system_ext.build.version.release=99.87.36
+ro.system_ext.build.version.incremental=eng.runner
+ro.system_ext.build.version.release_or_codename=99.87.36
+ro.system_ext.build.fingerprint=POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys
+ro.actionable_compatible_property.enabled=true
+ro.board.api_level=202504
+ro.board.api_frozen=true
+ro.vendor.build.date=Sun Dec 27 06:04:51 UTC 2026
+ro.vendor.build.date.utc=1798351491
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.vendor.api_level=30
+ro.product.board=msmnile
+ro.product.vendor.name=aera_vayu
+ro.product.vendor.brand=POCO
+ro.product.vendor.model=M2102J20SG
+ro.product.vendor.device=vayu
+ro.product.vendor.manufacturer=Xiaomi
+ro.product.first_api_level=30
+ro.cold_boot_done=true
+ro.bionic.arch=arm64
+ro.bionic.2nd_arch=arm
+ro.bionic.cpu_variant=cortex-a76
+ro.bionic.2nd_cpu_variant=cortex-a55
+ro.dalvik.vm.native.bridge=0
+ro.dalvik.vm.enable_uffd_gc=false
+ro.zygote=zygote64_32
+dalvik.vm.isa.arm.variant=cortex-a55
+dalvik.vm.isa.arm.features=default
+dalvik.vm.isa.arm64.variant=cortex-a76
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.dexopt.secondary=true
+dalvik.vm.dexopt.thermal-cutoff=2
+dalvik.vm.usejit=true
+dalvik.vm.madvise.odexfile.size=104857600
+dalvik.vm.madvise.vdexfile.size=104857600
+dalvik.vm.lockprof.threshold=500
+dalvik.vm.dex2oat-Xms=64m
+dalvik.vm.dex2oat-Xmx=512m
+dalvik.vm.minidebuginfo=true
+dalvik.vm.useartservice=true
+dalvik.vm.appimageformat=lz4
+dalvik.vm.enable_pr_dexopt=true
+dalvik.vm.disable-odrefresh=true
+dalvik.vm.image-dex2oat-Xms=64m
+dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.usap_pool_enabled=false
+dalvik.vm.usap_pool_size_max=3
+dalvik.vm.usap_pool_size_min=1
+dalvik.vm.dex2oat-minidebuginfo=true
+dalvik.vm.usap_refill_threshold=1
+dalvik.vm.usap_pool_refill_delay_ms=3000
+dalvik.vm.disable-art-service-dexopt=true
+dalvik.vm.dex2oat-max-image-block-size=524288
+dalvik.vm.dex2oat-resolve-startup-strings=true
+persist.sys.dalvik.vm.lib.2=libart.so
+debug.atrace.tags.enableflags=0
+ro.aera.boot=1
+ro.aera.boot.header.version=2
+ro.aera.type=Unofficial
+ro.aera.build=aera
+ro.aera.build.status=Unofficial
+ro.aera.status=Unofficial
+ro.aera.release.channel=Beta
+ro.aera.release.version=R1.0
+ro.aera.vanilla=1
+ro.aera.variant=default
+ro.aera.root_manager.enabled=1
+ro.aera.crypto_enabled=1
+ro.aera.substitute_permissions=1
+ro.twrp.target.devices=vayu
+ro.twrp.support_ab_ota=false
+ro.wifi.channels=
+ro.allow.mock.location=1
+ro.build.date.utc_aera=1798356211
+ro.build.aera_id=22bf434d-877e-41c9-9c06-579d892a0270
+ro.build.selinux=1
+ro.build.version.sdk_full=36.0
+ro.build.version.known_codenames=Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava
+ro.build.version.release_or_preview_display=16
+ro.build.aera_codebase=2026-11-15 (1cabc50)
+ro.kernel.android.checkjni=1
+ro.kernel.version=4.14
+ro.system.build.version.sdk_full=36.0
+ro.system.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.system.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.system.product.cpu.abilist64=arm64-v8a
+ro.product.build.version.sdk_full=36.0
+ro.product.vendor.marketname=POCO X3 Pro
+ro.appsearch.feature.enable_isolated_storage=
+ro.bootimage.build.date.utc_aera=1798356211
+ro.fastbootd.available=1
+ro.system_ext.build.version.sdk_full=36.0
+ro.postinstall.fstab.prefix=/system
+fbe.contents=aes-256-xts
+fbe.metadata.wrappedkey=true
+fbe.filenames=aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+aera.super.partition=true
+aera.crash_counter=0
+init.svc_debug.no_fatal.zygote=true
+twrp.user.0.decrypt=0
+twrp.super.symlinks_created=true
+fstab.additional=1
+crypto.ready=1
+metadata.contents=aes-256-xts
+metadata.filenames=wrappedkey_v0
+keymaster_ver=4.x
+tw_boot_header_version=2
+ro.product.build.16k_page.enabled=false
+ro.apex.updatable=true
+ro.boot.product.hardware.sku=vayu
+ro.boot.fstab_suffix=default
+ro.boot.dynamic_partitions=true
+ro.hwui.use_vulkan=
+ro.board.platform=msmnile
+ro.build.ab_update=false
+pm.dexopt.ab-ota=speed-profile
+pm.dexopt.shared=speed
+pm.dexopt.cmdline=verify
+pm.dexopt.install=speed-profile
+pm.dexopt.inactive=verify
+pm.dexopt.bg-dexopt=speed-profile
+pm.dexopt.post-boot=verify
+pm.dexopt.first-boot=verify
+pm.dexopt.install-bulk=speed-profile
+pm.dexopt.install-fast=skip
+pm.dexopt.boot-after-ota=verify
+pm.dexopt.install-bulk-secondary=verify
+pm.dexopt.install-bulk-downgraded=verify
+pm.dexopt.boot-after-mainline-update=verify
+pm.dexopt.install-bulk-secondary-downgraded=verify
+sys.usb.ffs.ready=1
+ro.build.fingerprint=POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys
+ro.gsid.image_running=0
+gsid.image_installed=0
+hwservicemanager.ready=true
+sys.init.perf_lsm_hooks=1
+init.svc.logd=running
+init.svc.charger=running
+init.svc.ueventd=running
+init.svc.qseecomd=running
+init.svc.recovery=running
+init.svc.keystore2=running
+init.svc.prepdecrypt=stopped
+init.svc.aera-gralloc=running
+init.svc.health-hal-2-1=running
+init.svc.servicemanager=running
+init.svc.unified-script=stopped
+init.svc.hwservicemanager=running
+init.svc.keymaster-4-1-qti=running
+init.svc.vndservicemanager=running
+init.svc.gatekeeper-1-0-qti=restarting
+init.svc.aera-audio-bootstrap=running
+init.svc.adbd=running
+init.svc_debug_pid.adbd=994
+init.svc_debug_pid.logd=546
+init.svc_debug_pid.vendor.per_mgr=746
+init.svc_debug_pid.vendor.qrtr-ns=679
+init.svc_debug_pid.vendor.pd_mapper=698
+init.svc_debug_pid.vendor.per_proxy=758
+init.svc_debug_pid.vendor.cnss-daemon=824
+init.svc_debug_pid.vendor.rmt_storage=714
+init.svc_debug_pid.vendor.tftp_server=725
+init.svc_debug_pid.vendor.qcom-wifi-sh=659
+init.svc_debug_pid.charger=649
+init.svc_debug_pid.ueventd=536
+init.svc_debug_pid.qseecomd=871
+init.svc_debug_pid.recovery=650
+init.svc_debug_pid.keystore2=551
+init.svc_debug_pid.prepdecrypt=
+init.svc_debug_pid.aera-gralloc=648
+init.svc_debug_pid.health-hal-2-1=654
+init.svc_debug_pid.servicemanager=549
+init.svc_debug_pid.unified-script=
+init.svc_debug_pid.hwservicemanager=548
+init.svc_debug_pid.keymaster-4-1-qti=885
+init.svc_debug_pid.vndservicemanager=550
+init.svc_debug_pid.gatekeeper-1-0-qti=1036
+init.svc_debug_pid.aera-audio-bootstrap=656
+keystore.crash_count=0
+ro.logd.kernel=true
+logd.ready=true
+ro.cp_system_other_odex=1
+ro.product.page_size=4096
+persist.debug.dalvik.vm.core_platform_api_policy=just-warn
+persist.debug.perfetto.persistent_sysui_tracing_for_bugreport=1
+ro.property_service.version=2
+ro.minui.pixel_format=RGBX_8888
+ro.minui.overscan_percent=0
+ro.recovery.usb.adb.pid=D001
+ro.recovery.usb.vid=18D1
+ro.recovery.usb.fastboot.pid=4EE0
+ro.boot.serialno=7037f63d
+ro.serialno=7037f63d
+servicemanager.ready=true
+service.adb.root=1
+ro.surface_flinger.game_default_frame_rate_override=60
+dev.mnt.blk.odm=
+dev.mnt.blk.cust=sda31
+dev.mnt.blk.data=sda32
+dev.mnt.blk.data.user.0=sda32
+dev.mnt.blk.cache=sda29
+dev.mnt.blk.vendor=
+dev.mnt.blk.vendor.firmware_mnt=sde52
+dev.mnt.blk.persist=
+dev.mnt.blk.product=
+dev.mnt.blk.sdcard1=
+dev.mnt.blk.firmware=
+dev.mnt.blk.metadata=sda19
+dev.mnt.blk.system_ext=
+dev.mnt.blk.system_root=
+dev.mnt.dev.odm=
+dev.mnt.dev.cust=sda31
+dev.mnt.dev.data=dm-5
+dev.mnt.dev.data.user.0=dm-5
+dev.mnt.dev.cache=sda29
+dev.mnt.dev.vendor=
+dev.mnt.dev.vendor.firmware_mnt=sde52
+dev.mnt.dev.persist=
+dev.mnt.dev.product=
+dev.mnt.dev.sdcard1=
+dev.mnt.dev.firmware=
+dev.mnt.dev.metadata=sda19
+dev.mnt.dev.system_ext=
+dev.mnt.dev.system_root=
+dev.mnt.rootdisk.odm=
+dev.mnt.rootdisk.cust=sda
+dev.mnt.rootdisk.data=sda
+dev.mnt.rootdisk.data.user.0=sda
+dev.mnt.rootdisk.cache=sda
+dev.mnt.rootdisk.vendor=
+dev.mnt.rootdisk.vendor.firmware_mnt=sde
+dev.mnt.rootdisk.persist=
+dev.mnt.rootdisk.product=
+dev.mnt.rootdisk.sdcard1=
+dev.mnt.rootdisk.firmware=
+dev.mnt.rootdisk.metadata=sda
+dev.mnt.rootdisk.system_ext=
+dev.mnt.rootdisk.system_root=
+net.bt.name=Android
+sys.usb.rmnet.func.name=rmnet_bam
+sys.usb.rndis.func.name=rndis_bam
+persist.sys.usb.config=adb
+persist.sys.disable_rescue=true
+persist.sys.isUsbOtgEnabled=true
+persist.sys.timezone=UTC-7:00
+persist.traced.enable=1
+sys.usb.state=adb
+sys.usb.config=adb
+sys.usb.configfs=1
+sys.usb.controller=a600000.dwc3
+sys.usb.config.aera_fastbootd=0
+sys.usb.config.aera_soft_switch=0
+ro.secure=0
+ro.debuggable=1
+ro.odm.build.id=BP2A.250605.031.A2
+ro.odm.build.tags=test-keys
+ro.odm.build.type=eng
+ro.odm.build.version.sdk=36
+ro.odm.build.version.release=99.87.36
+ro.odm.build.version.sdk_full=36.0
+ro.odm.build.version.release_or_codename=99.87.36
+ro.odm.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist64=arm64-v8a
+init.svc.vendor.per_mgr=running
+init.svc.vendor.qrtr-ns=running
+init.svc.vendor.pd_mapper=running
+init.svc.vendor.per_proxy=running
+init.svc.vendor.cnss-daemon=running
+init.svc.vendor.rmt_storage=running
+init.svc.vendor.tftp_server=running
+init.svc.vendor.qcom-wifi-sh=running
+vendor.sys.listeners.registered=true
+vendor.aera.fingerprint.sensor_x=1030
+vendor.aera.fingerprint.sensor_y=1000
+vendor.aera.fingerprint.display_width=1080
+vendor.aera.fingerprint.sensor_radius=48
+vendor.aera.fingerprint.display_height=2400
+vendor.gatekeeper.disable_spu=true
+vendor.peripheral.slpi.state=OFFLINE
+vendor.peripheral.spss.state=OFFLINE
+vendor.peripheral.modem.state=ONLINE
+vendor.peripheral.shutdown_critical_list=modem 
+ro.vendor.build.security_patch=2127-12-31
+ro.crypto.volume.metadata.method=dm-default-key
+ro.crypto.volume.filenames_mode=aes-256-cts
+ro.crypto.dm_default_key.options_format.version=2
+ro.crypto.metadata.enabled=true
+ro.crypto.fs_crypto_blkdev=/dev/block/mapper/userdata
+ro.crypto.type=file
+ro.crypto.state=encrypted
+
+I:Overriding ro.build.date.utc with value: "0"
+I:Overriding ro.bootimage.build.date.utc with value: "0"
+I:Overriding ro.vendor.build.date.utc with value: "0"
+I:Overriding ro.system.build.date.utc with value: "0"
+I:Overriding ro.system_ext.build.date.utc with value: "0"
+I:Overriding ro.product.build.date.utc with value: "0"
+I:Overriding ro.odm.build.date.utc with value: "0"
+I:DEBUG: AERA: running the startup script...
+AERA_BUILD_DATE=Sun Dec 27 07:23:31 2026
+DEBUG: AERA: AERA_DEVICE=vayu
+DEBUG: AERA: AERA_KERNEL=4.14.340-OrangeFox-vayu-crdroid-340
+DEBUG: AERA: SYSTEM_ROOT=1
+DEBUG: AERA: PROPER_SAR=1
+DEBUG: AERA: AERA_SCRIPT_DATE=20251120
+DEBUG: AERA: ANDROID_SDK=34
+DEBUG: AERA: INCREMENTAL_VERSION=eng.admin.20240512.195544
+DEBUG: AERA: RELEASE_VERSION=14
+DEBUG: AERA: BUILD_FLAVOR=cherish_vayu-userdebug
+DEBUG: AERA: ROM_FINGERPRINT=Xiaomi/vayu_global/vayu:13/TKQ1.221013.002/V14.0.1.0.TJUMIXM:user/release-keys
+DEBUG: AERA: Fox properties:
+[aera.crash_counter]: [0]
+[aera.postinit.status]: [1]
+[aera.product.block_device]: [/dev/block/dm-2]
+[aera.product.mount_point]: [/product]
+[aera.product.partition]: [1]
+[aera.rom.sdk]: [34]
+[aera.super.block_device]: [/dev/block/by-name/super]
+[aera.super.mount_point]: [/super]
+[aera.super.partition]: [true]
+[aera.system.block_device]: [/dev/block/dm-0]
+[aera.system.fingerprint]: [Xiaomi/vayu_global/vayu:13/TKQ1.221013.002/V14.0.1.0.TJUMIXM:user/release-keys]
+[aera.system.incremental]: [eng.admin.20240512.195544]
+[aera.system.mount_point]: [/system_root]
+[aera.system.release]: [14]
+[aera.vendor.block_device]: [/dev/block/dm-1]
+[aera.vendor.mount_point]: [/vendor]
+[init.svc.aera-audio-bootstrap]: [running]
+[init.svc.aera-gralloc]: [running]
+[init.svc_debug_pid.aera-audio-bootstrap]: [656]
+[init.svc_debug_pid.aera-gralloc]: [648]
+[ro.aera.boot]: [1]
+[ro.aera.boot.header.version]: [2]
+[ro.aera.build]: [aera]
+[ro.aera.build.status]: [Unofficial]
+[ro.aera.crypto_enabled]: [1]
+[ro.aera.home]: [/sdcard/AERA]
+[ro.aera.kernel]: [4.14.340-OrangeFox-vayu-crdroid-340]
+[ro.aera.release.channel]: [Beta]
+[ro.aera.release.version]: [R1.0]
+[ro.aera.root_manager.enabled]: [1]
+[ro.aera.sar]: [1]
+[ro.aera.settings]: [/data/recovery/AERA]
+[ro.aera.status]: [Unofficial]
+[ro.aera.substitute_permissions]: [1]
+[ro.aera.type]: [Unofficial]
+[ro.aera.vanilla]: [1]
+[ro.aera.variant]: [default]
+[ro.bootimage.build.date.utc_aera]: [1798356211]
+[ro.boottime.aera-audio-bootstrap]: [6218096346]
+[ro.boottime.aera-gralloc]: [6198932282]
+[ro.build.aera_codebase]: [2026-11-15 (1cabc50)]
+[ro.build.aera_id]: [22bf434d-877e-41c9-9c06-579d892a0270]
+[ro.build.date.utc_aera]: [1798356211]
+[ro.build.description]: [aera_vayu-eng 99.87.36 BP2A.250605.031.A2 eng.runner test-keys]
+[ro.build.display.id]: [aera_vayu-eng 99.87.36 BP2A.250605.031.A2 eng.runner test-keys]
+[ro.build.flavor]: [aera_vayu-eng]
+[ro.odm.build.fingerprint]: [POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys]
+[ro.product.build.fingerprint]: [POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys]
+[ro.product.odm.name]: [aera_vayu]
+[ro.product.product.name]: [aera_vayu]
+[ro.product.system.name]: [aera_vayu]
+[ro.product.system_ext.name]: [aera_vayu]
+[ro.product.vendor.name]: [aera_vayu]
+[ro.system.build.fingerprint]: [POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys]
+[ro.system_ext.build.fingerprint]: [POCO/aera_vayu/vayu:99.87.36/BP2A.250605.031.A2/eng.runner:eng/test-keys]
+[sys.usb.config.aera_fastbootd]: [0]
+[sys.usb.config.aera_soft_switch]: [0]
+[vendor.aera.fingerprint.display_height]: [2400]
+[vendor.aera.fingerprint.display_width]: [1080]
+[vendor.aera.fingerprint.sensor_radius]: [48]
+[vendor.aera.fingerprint.sensor_x]: [1030]
+[vendor.aera.fingerprint.sensor_y]: [1000]
+I:Process ended with no errors.
+I:- Using the ROM's fingerprint (Xiaomi/vayu_global/vayu:13/TKQ1.221013.002/V14.0.1.0.TJUMIXM:user/release-keys)
+I:Process ended with no errors.
+copying '/data/misc/keystore/persistent.sqlite' to '/tmp/misc/keystore/persistent.sqlite'
+I:Is encrypted, do decrypt page first
+I:TWFunc::Set_Brightness: Setting brightness control to 1228
+I:AERA: restored early UI preferences from /data/recovery/AERA/early-ui.conf.
+matches was 1 on <</>>
+I:Reloading input devices
+matches was 1 on <</>>
+Attempting to decrypt FBE for user 0...
+Attempting to decrypt user
+Handle is 'c3378b143c15bf58'
+password type: PIN
+Using synthetic password method
+Attempting to decrypt user's synthetic password
+fscrypt::GetPassword_Token
+Is_Weaver
+using secdis to decrypt spblob
