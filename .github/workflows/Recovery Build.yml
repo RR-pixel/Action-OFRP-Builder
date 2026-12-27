@@ -129,6 +129,40 @@ jobs:
         git clone --depth=1 ${{ env.DEVICE_TREE_URL }} -b ${{ env.DEVICE_TREE_BRANCH }} ./${{ env.DEVICE_PATH }}
       working-directory: ${{ steps.pwd.outputs.workspace-folder }}
 
+    - name: Apply QTI Gatekeeper patch
+      run: |
+        cd ${{ steps.pwd.outputs.workspace-folder }}/${{ env.MANIFEST_BRANCH }}
+
+        PATCH_FILE="${{ env.DEVICE_PATH }}/patches/patch-qcom-gatekeeper-user.patch"
+
+        if [[ ! -f "$PATCH_FILE" ]]; then
+          echo "::error::Patch file not found: $PATCH_FILE"
+          exit 1
+        fi
+
+        mapfile -t COMMON_FILES < <(
+          find . -type f \
+            -path '*/crypto_fbe/init.recovery.qcom_decrypt.fbe.rc'
+        )
+
+        if [[ ${#COMMON_FILES[@]} -ne 1 ]]; then
+          echo "::error::Expected exactly one AERA common FBE init file, found ${#COMMON_FILES[@]}"
+          exit 1
+        fi
+
+        COMMON_RC="${COMMON_FILES[0]}"
+        COMMON_DIR="${COMMON_RC%/crypto_fbe/init.recovery.qcom_decrypt.fbe.rc}"
+
+        echo "Patch file: $PATCH_FILE"
+        echo "Target common tree: $COMMON_DIR"
+
+        git -C "$COMMON_DIR" apply --check "$PATCH_FILE"
+        git -C "$COMMON_DIR" apply "$PATCH_FILE"
+
+        echo "=== QTI Gatekeeper patch applied ==="
+        sed -n '/service gatekeeper-1-0-qti/,/disabled/p' "$COMMON_RC"
+      working-directory: ${{ steps.pwd.outputs.workspace-folder }}
+
     - name: Patch fingerprint HIDL 2.1
       run: |
         cd ${{ steps.pwd.outputs.workspace-folder }}/${{ env.MANIFEST_BRANCH }}
